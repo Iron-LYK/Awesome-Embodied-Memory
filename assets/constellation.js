@@ -6,8 +6,8 @@ if(!data||!$('constellation'))return;
 const papers=data.records,tax=data.taxonomy;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const layouts={
- 'vla':{color:'#8cc5f2',at:[185,118],children:[[92,52],[168,34],[248,56],[72,128],[108,192]],name:['VLA','VLA 动作记忆']},
- 'wam':{color:'#8fd9be',at:[615,118],children:[[552,56],[632,34],[708,52],[728,128],[692,192]],name:['WAM','WAM 世界动作']},
+ 'vla':{color:'#8cc5f2',at:[185,118],children:[[92,52],[168,34],[248,56],[72,128],[108,192]],name:['VLA','VLA']},
+ 'wam':{color:'#8fd9be',at:[615,118],children:[[552,56],[632,34],[708,52],[728,128],[692,192]],name:['WAM','WAM']},
  'vlm-foundations':{color:'#c8b5f8',at:[152,305],children:[[74,234],[46,292],[58,358],[134,228],[228,258]],name:['VLM Foundations','VLM 记忆基础']},
  'agentic-robotics':{color:'#f2cc94',at:[648,305],children:[[572,258],[666,228],[742,272],[746,348]],name:['Agentic Robotics','智能体机器人']},
  'benchmarks':{color:'#f4aab9',at:[225,488],children:[[108,444],[122,532],[318,452],[326,538]],name:['Benchmarks','具身评测基准']},

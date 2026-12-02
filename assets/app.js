@@ -44,7 +44,7 @@ function translateStatic(){document.documentElement.lang=language==='zh'?'zh-CN'
  fillSelect('role',[['',t('allRoles')],...['primary','context','survey'].map(x=>[x,t(x)])]);
  fillSelect('sort',['newest','oldest','title'].map(x=>[x,t(x)]));
  const repo=safeURL(data.project?.repository_url),repoLink=$('repositoryLink');repoLink.hidden=false;repoLink.setAttribute('aria-disabled',String(!repo));repoLink.setAttribute('aria-label','AWESOME-EMBODIED-MEMORY · '+(repo?'GitHub':t('repositoryPending')));repoLink.title=repo?'GitHub':t('repositoryPending');if(repo){repoLink.href=repo;repoLink.removeAttribute('aria-disabled');}else repoLink.removeAttribute('href');
- $('paperTotal').textContent=records.length;$('updated').textContent=data.updated.replaceAll('-','.');$('researchTotal').textContent=records.length;
+ $('paperTotal').textContent=records.length;$('researchTotal').textContent=records.length;
  renderEditorial();}
 function renderEditorial(){
  const tabColors=['#4C7CA8','#46886D','#7768A6','#B87846','#42858C','#B45E67'];
