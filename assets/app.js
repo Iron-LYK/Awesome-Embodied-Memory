@@ -40,7 +40,7 @@ function translateStatic(){document.documentElement.lang=language==='zh'?'zh-CN'
  for(const attr of ['placeholder','aria-label'])document.querySelectorAll('[data-i18n-'+attr+']').forEach(el=>el.setAttribute(attr,t(el.getAttribute('data-i18n-'+attr))));
  $('languageLabel').textContent=language==='zh'?'简体中文':'English';document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===language));
  fillSelect('mechanism',[['',t('allMechanisms')],...tax.mechanism_tags.map(x=>[x.id,label(x)])]);
- fillSelect('evidence',[['',t('allSources')],...['preprint','report','publication','prepublication'].map(x=>[x,t(x)])]);
+ fillSelect('evidence',[['',t('allSources')],...['preprint','report','publication'].map(x=>[x,t(x)])]);
  fillSelect('role',[['',t('allRoles')],...['primary','context','survey'].map(x=>[x,t(x)])]);
  fillSelect('sort',['newest','oldest','title'].map(x=>[x,t(x)]));
  const repo=safeURL(data.project?.repository_url),repoLink=$('repositoryLink');repoLink.hidden=false;repoLink.setAttribute('aria-disabled',String(!repo));repoLink.setAttribute('aria-label','AWESOME-EMBODIED-MEMORY · '+(repo?'GitHub':t('repositoryPending')));repoLink.title=repo?'GitHub':t('repositoryPending');if(repo){repoLink.href=repo;repoLink.removeAttribute('aria-disabled');}else repoLink.removeAttribute('href');

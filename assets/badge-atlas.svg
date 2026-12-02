@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="42" viewBox="0 0 336 42" role="img" aria-label="Interactive Research Atlas · Explore 6 Galaxies">
+  <defs>
+    <linearGradient id="atlasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132A46"/>
+      <stop offset="52%" stop-color="#1B435E"/>
+      <stop offset="100%" stop-color="#293862"/>
+    </linearGradient>
+    <linearGradient id="chipBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="334.5" height="40.5" rx="9" fill="url(#atlasBg)" stroke="#5EEAD4" stroke-opacity="0.65" stroke-width="1.3"/>
+  <!-- Custom Embodied Memory 6-Galaxy Constellation Logo -->
+  <g transform="translate(23, 21)">
+    <circle cx="0" cy="0" r="14.5" fill="#0B192C" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="10" fill="url(#coreGlow)"/>
+    <!-- Neural orbital links to 6 galaxies -->
+    <g stroke="#93C5FD" stroke-opacity="0.55" stroke-width="0.85">
+      <line x1="0" y1="0" x2="0" y2="-10.5"/>
+      <line x1="0" y1="0" x2="9.1" y2="-5.2"/>
+      <line x1="0" y1="0" x2="9.1" y2="5.2"/>
+      <line x1="0" y1="0" x2="0" y2="10.5"/>
+      <line x1="0" y1="0" x2="-9.1" y2="5.2"/>
+      <line x1="0" y1="0" x2="-9.1" y2="-5.2"/>
+    </g>
+    <!-- 6 Galaxy Stars matching the 6 domain colors -->
+    <circle cx="0" cy="-10.5" r="2.1" fill="#8CC5F2"/>
+    <circle cx="9.1" cy="-5.2" r="2.1" fill="#8FD9BE"/>
+    <circle cx="9.1" cy="5.2" r="2.1" fill="#C8B5F8"/>
+    <circle cx="0" cy="10.5" r="2.1" fill="#F2CC94"/>
+    <circle cx="-9.1" cy="5.2" r="2.1" fill="#84DFE3"/>
+    <circle cx="-9.1" cy="-5.2" r="2.1" fill="#F4AAB9"/>
+    <!-- Central Memory Core -->
+    <circle cx="0" cy="0" r="3.6" fill="#F8FAFC" stroke="#38BDF8" stroke-width="1.0"/>
+  </g>
+  <text x="46" y="25.5" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.1">Interactive Research Atlas</text>
+  <rect x="228" y="9" width="96" height="24" rx="6" fill="url(#chipBg)"/>
+  <text x="276" y="25" text-anchor="middle" fill="#0F2942" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.6" font-weight="700">6 Galaxies ↗</text>
+</svg>
