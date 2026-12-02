@@ -3,7 +3,7 @@
 # Awesome-Embodied-Memory
 ### *Remember the world. Carry the past. Act on experience.*
 
-[![GitHub Repository](../assets/badge-repo.svg)](https://github.com/Iron-LYK/Awesome-Embodied-Memory)&nbsp;&nbsp;[![Interactive Research Atlas](../assets/badge-atlas.svg)](../index.html)
+[![GitHub Repository](../assets/badge-repo.svg)](https://github.com/Iron-LYK/Awesome-Embodied-Memory)&nbsp;&nbsp;[![Interactive Website](../assets/badge-atlas.svg)](../index.html)
 
 A curated map of memory across **VLA**, **WAM** (action-coupled world-action models), **VLM Foundations**, **Agentic Robotics**, **Robot-Use Agents**, and **Benchmarks**.
 

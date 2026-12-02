@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="206" height="28" viewBox="0 0 206 28" role="img" aria-label="Interactive Research Atlas">
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="28" viewBox="0 0 172 28" role="img" aria-label="Interactive Website">
   <defs>
     <linearGradient id="atlasBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#194B68"/>
@@ -10,8 +10,8 @@
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="0.6" y="0.6" width="204.8" height="26.8" rx="6" fill="url(#atlasBg)" stroke="#5EEAD4" stroke-opacity="0.7" stroke-width="1.05"/>
-  <line x1="6" y1="1.5" x2="200" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+  <rect x="0.6" y="0.6" width="170.8" height="26.8" rx="6" fill="url(#atlasBg)" stroke="#5EEAD4" stroke-opacity="0.7" stroke-width="1.05"/>
+  <line x1="6" y1="1.5" x2="166" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
   <!-- Compact 6-Galaxy Constellation Emblem -->
   <g transform="translate(16, 14)">
     <circle cx="0" cy="0" r="9.2" fill="#0B192C" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="0.75"/>
@@ -32,6 +32,6 @@
     <circle cx="-5.7" cy="-3.3" r="1.4" fill="#F4AAB9"/>
     <circle cx="0" cy="0" r="2.3" fill="#F8FAFC" stroke="#38BDF8" stroke-width="0.7"/>
   </g>
-  <text x="32" y="18.2" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0.1">Interactive Research Atlas</text>
-  <text x="190" y="18.2" fill="#99F6E4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">↗</text>
+  <text x="32" y="18.2" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="650" letter-spacing="0.1">Interactive Website</text>
+  <text x="155" y="18.2" fill="#99F6E4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">↗</text>
 </svg>
