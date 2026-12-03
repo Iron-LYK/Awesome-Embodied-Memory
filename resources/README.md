@@ -5,7 +5,7 @@
 
 [![GitHub Repository](../assets/badge-repo.svg)](https://github.com/Iron-LYK/Awesome-Embodied-Memory)&nbsp;&nbsp;[![Interactive Website](../assets/badge-atlas.svg)](../index.html)
 
-A curated map of memory across **VLA**, **WAM** (action-coupled world-action models), **VLM Foundations**, **Agentic Robotics**, **Robot-Use Agents**, and **Benchmarks**.
+A curated map of memory across **VLA**, **WAM**, **VLM Foundations**, **Agentic Robotics**, **Robot-Use Agents**, and **Benchmarks**.
 
 </div>
 
@@ -17,56 +17,57 @@ A curated map of memory across **VLA**, **WAM** (action-coupled world-action mod
 
 | Domain | The memory question | Subcategories | Works |
 |:---|:---|:---|---:|
-| 🦾 **[VLA](#vla)** | Which short-horizon visual, kinematic, or tactile cues guide the next action chunk? | [Sliding Video KV](#vla--sliding-kv) · [Pooled KV & Recurrent Slots](#vla--pooled-slots) · [Keyframe & Demo Banks](#vla--keyframe-banks) · [Progress & Action Tails](#vla--progress-tails) · [3D Tracks & Tactile Buffers](#vla--tracks-tactile) | **191** |
-| 🌐 **[WAM](#wam)** | How do predictive spatiotemporal priors and clean observation caches ground closed-loop control? | [Video Co-Training](#wam--predictive-cotraining) · [Clean-Observation KV & VAE](#wam--clean-obs-kv) · [Event-Gated & Utility Banks](#wam--event-banks) · [3D/4D & Object-Centric WAM](#wam--spatial-object) · [Lookahead & Distilled WAM](#wam--rollout-distilled) | **52** |
-| 🧠 **[VLM Foundations](#vlm-foundations)** | How do vision-language and general agent foundations retain, index, and curate multimodal state? | [Visual Compression & Long-Context](#vlm--long-compressed) · [KV-Cache & Streaming Session](#vlm--kv-streaming) · [Multimodal RAG & Lifelong VLM](#vlm--rag-lifelong) · [Agent Memory & Lifecycle](#vlm--agent-memory) · [Foundations & Surveys](#vlm--surveys) | **80** |
-| 🤖 **[Agentic Robotics](#agentic-robotics)** | How do embodied harnesses maintain revisable spatial and task beliefs across rooms and hours? | [Episodic Archives](#agentic--episodic-archive) · [Dynamic 3D Scene Graphs](#agentic--dynamic-3d-graph) · [Revisable Ledgers & Layered Control](#agentic--revisable-ledger) · [Skills & Reflective Curation](#agentic--skills-reflection) | **143** |
-| 🛠️ **[Robot-Use Agents](#rua)** | How do general reasoning and coding agents operate robots, evolve memory harnesses, and distill fast skills? | [Direct-Control & TAMP RUAs](#rua--direct-control) · [Evolving Memory Harnesses](#rua--evolving-harness) · [Compiled Skills & Code RUAs](#rua--compiled-skills) · [Distilled & Unified RUAs](#rua--distilled-unified) | **45** |
-| 🧪 **[Benchmarks](#benchmarks)** | Does stored memory genuinely guide timely, safe closed-loop actions beyond shortcuts and paused simulators? | [Manipulation & Causal Audits](#benchmarks--manipulation-causal) · [WAM & Live-Clock Suites](#benchmarks--wam-live) · [Spatial Revisits & Streams](#benchmarks--spatial-egocentric) · [Lifespan, Compaction & Safety](#benchmarks--lifespan-safety) | **84** |
+| 🦾 **[VLA](#vla)** | Which short-horizon visual, kinematic, or tactile cues guide the next action chunk? | [Sliding Video KV](#vla--sliding-kv) · [Pooled KV & Slots](#vla--pooled-slots) · [Keyframe & Demo Banks](#vla--keyframe-banks) · [Progress & Action Tails](#vla--progress-tails) · [3D Tracks & Tactile](#vla--tracks-tactile) | **193** |
+| 🌐 **[WAM](#wam)** | How do predictive spatiotemporal priors and clean observation caches ground closed-loop control? | [Video Co-Training](#wam--predictive-cotraining) · [Clean-Obs KV & VAE](#wam--clean-obs-kv) · [Event & Utility Banks](#wam--event-banks) · [3D/4D & Object WAM](#wam--spatial-object) · [Lookahead & Distilled](#wam--rollout-distilled) | **54** |
+| 🧠 **[VLM Foundations](#vlm-foundations)** | How do VLM and general agent foundations compress, retrieve, and self-evolve memory and harnesses? | [Visual Compression](#vlm--long-compressed) · [KV & Streaming](#vlm--kv-streaming) · [MM-RAG & Lifelong](#vlm--rag-lifelong) · [Agent Memory](#vlm--agent-memory) · [Harness & RSI Memory](#vlm--harness-rsi) · [Foundations & Surveys](#vlm--surveys) | **99** |
+| 🤖 **[Agentic Robotics](#agentic-robotics)** | How do embodied harnesses maintain revisable spatial and task beliefs across rooms and hours? | [Episodic Archives](#agentic--episodic-archive) · [Dynamic 3D Graphs](#agentic--dynamic-3d-graph) · [Revisable Ledgers](#agentic--revisable-ledger) · [Skills & Reflection](#agentic--skills-reflection) | **152** |
+| 🛠️ **[Robot-Use Agents](#rua)** | How do general reasoning and coding agents operate robots, evolve memory harnesses, and distill fast skills? | [Direct-Control RUAs](#rua--direct-control) · [Evolving Harnesses](#rua--evolving-harness) · [Compiled Skills](#rua--compiled-skills) · [Distilled & Unified](#rua--distilled-unified) | **65** |
+| 🧪 **[Benchmarks](#benchmarks)** | Does stored memory genuinely guide timely, safe closed-loop actions beyond shortcuts and paused simulators? | [Manipulation & Causal](#benchmarks--manipulation-causal) · [WAM & Live Clocks](#benchmarks--wam-live) · [Spatial & Streams](#benchmarks--spatial-egocentric) · [Lifespan & Safety](#benchmarks--lifespan-safety) | **85** |
 
-**How to read the map:** **VLA** and **WAM** govern fast closed-loop visuomotor control (System 1, 5–200 ms), where WAM covers strictly robotic action-coupled world-action models rather than action-free video generators; **VLM Foundations**, **Agentic Robotics**, and **Robot-Use Agents** govern deliberative multimodal memory, receipt-grounded 3D/task beliefs, and code/tool-driven robot harnesses (System 2, 0.2–10+ s); and **Benchmarks** audit causal history reliance, Mind–Action composition, spatial revisits, and live physical clocks. Each work is assigned one primary subcategory matching the radial wheel above (`◇` contextual baseline · `📚` survey).
+**How to read the map:** **VLA** and **WAM** govern fast closed-loop visuomotor control (System 1), where WAM covers strictly robotic action-coupled world-action models rather than action-free video generators; **VLM Foundations**, **Agentic Robotics**, and **Robot-Use Agents** govern deliberative multimodal memory, receipt-grounded 3D/task beliefs, and code/tool-driven robot harnesses (System 2); and **Benchmarks** audit causal history reliance, Mind–Action composition, spatial revisits, and live physical clocks. Each work is assigned one primary subcategory matching the radial wheel above (`◇` contextual baseline · `📚` survey).
 
 ### 📑 Contents
 
 - 🦾 **[VLA](#vla)**
   - [Sliding Video KV](#vla--sliding-kv)
-  - [Pooled KV & Recurrent Slots](#vla--pooled-slots)
+  - [Pooled KV & Slots](#vla--pooled-slots)
   - [Keyframe & Demo Banks](#vla--keyframe-banks)
   - [Progress & Action Tails](#vla--progress-tails)
-  - [3D Tracks & Tactile Buffers](#vla--tracks-tactile)
+  - [3D Tracks & Tactile](#vla--tracks-tactile)
 - 🌐 **[WAM](#wam)**
   - [Video Co-Training](#wam--predictive-cotraining)
-  - [Clean-Observation KV & VAE](#wam--clean-obs-kv)
-  - [Event-Gated & Utility Banks](#wam--event-banks)
-  - [3D/4D & Object-Centric WAM](#wam--spatial-object)
-  - [Lookahead & Distilled WAM](#wam--rollout-distilled)
+  - [Clean-Obs KV & VAE](#wam--clean-obs-kv)
+  - [Event & Utility Banks](#wam--event-banks)
+  - [3D/4D & Object WAM](#wam--spatial-object)
+  - [Lookahead & Distilled](#wam--rollout-distilled)
 - 🧠 **[VLM Foundations](#vlm-foundations)**
-  - [Visual Compression & Long-Context](#vlm--long-compressed)
-  - [KV-Cache & Streaming Session](#vlm--kv-streaming)
-  - [Multimodal RAG & Lifelong VLM](#vlm--rag-lifelong)
-  - [Agent Memory & Lifecycle](#vlm--agent-memory)
+  - [Visual Compression](#vlm--long-compressed)
+  - [KV & Streaming](#vlm--kv-streaming)
+  - [MM-RAG & Lifelong](#vlm--rag-lifelong)
+  - [Agent Memory](#vlm--agent-memory)
+  - [Harness & RSI Memory](#vlm--harness-rsi)
   - [Foundations & Surveys](#vlm--surveys)
 - 🤖 **[Agentic Robotics](#agentic-robotics)**
   - [Episodic Archives](#agentic--episodic-archive)
-  - [Dynamic 3D Scene Graphs](#agentic--dynamic-3d-graph)
-  - [Revisable Ledgers & Layered Control](#agentic--revisable-ledger)
-  - [Skills & Reflective Curation](#agentic--skills-reflection)
+  - [Dynamic 3D Graphs](#agentic--dynamic-3d-graph)
+  - [Revisable Ledgers](#agentic--revisable-ledger)
+  - [Skills & Reflection](#agentic--skills-reflection)
 - 🛠️ **[Robot-Use Agents](#rua)**
-  - [Direct-Control & TAMP RUAs](#rua--direct-control)
-  - [Evolving Memory Harnesses](#rua--evolving-harness)
-  - [Compiled Skills & Code RUAs](#rua--compiled-skills)
-  - [Distilled & Unified RUAs](#rua--distilled-unified)
+  - [Direct-Control RUAs](#rua--direct-control)
+  - [Evolving Harnesses](#rua--evolving-harness)
+  - [Compiled Skills](#rua--compiled-skills)
+  - [Distilled & Unified](#rua--distilled-unified)
 - 🧪 **[Benchmarks](#benchmarks)**
-  - [Manipulation & Causal Audits](#benchmarks--manipulation-causal)
-  - [WAM & Live-Clock Suites](#benchmarks--wam-live)
-  - [Spatial Revisits & Streams](#benchmarks--spatial-egocentric)
-  - [Lifespan, Compaction & Safety](#benchmarks--lifespan-safety)
+  - [Manipulation & Causal](#benchmarks--manipulation-causal)
+  - [WAM & Live Clocks](#benchmarks--wam-live)
+  - [Spatial & Streams](#benchmarks--spatial-egocentric)
+  - [Lifespan & Safety](#benchmarks--lifespan-safety)
 
 <a id="vla"></a>
 
 ## 🦾 VLA
 
-Memory-augmented vision-language-action (VLA) policies (5–200 ms System 1): sliding video KV windows, single-prefill pooled KV & recurrent slots, event-gated keyframe/demo banks, progress scratchpads & chunk-tail blending, and 3D tracks & tactile buffers.
+Memory-augmented vision-language-action (VLA) policies (System 1): sliding video KV windows, single-prefill pooled KV & recurrent slots, event-gated keyframe/demo banks, progress scratchpads & chunk-tail blending, and 3D tracks & tactile buffers.
 
 <a id="vla--sliding-kv"></a>
 
@@ -103,9 +104,9 @@ Sliding visual observation windows, background token pruning, and streaming vide
 
 <a id="vla--pooled-slots"></a>
 
-### 🧮 Pooled KV & Recurrent Slots · 44
+### 🧮 Pooled KV & Slots · 44
 
-Single-prefill 4×4 spatial Condition-KV pooling, compact query bottlenecks, and O(1) recurrent SSM or object-slot states.
+Single-prefill spatial Condition-KV pooling, compact query bottlenecks, and O(1) recurrent SSM or object-slot states.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
@@ -156,12 +157,14 @@ Single-prefill 4×4 spatial Condition-KV pooling, compact query bottlenecks, and
 
 <a id="vla--keyframe-banks"></a>
 
-### 🗂️ Keyframe & Demo Banks · 47
+### 🗂️ Keyframe & Demo Banks · 49
 
-Salient event-gated keyframe banks, promptable mask memories, and test-time in-context demonstration retrieval.
+Salient event-gated keyframe banks, hippocampal consolidation, source-distribution recall anchors, and in-context demo retrieval.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies](https://arxiv.org/abs/2611.23731) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.23731) | arXiv<br>2026-11-18 | Maps retrieved episodic patch tokens into Gaussian action-space anchors that serve directly as the source distribution for flow-matching policies. |
+| [HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes](https://arxiv.org/abs/2611.09355) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.09355) | arXiv<br>2026-11-06 | Applies hippocampal-inspired episodic consolidation, redundancy pruning, and semantic composition to 3D-scene VLA policies. |
 | [When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models](https://arxiv.org/abs/2610.22556v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.22556v1) [![Web](../assets/link-web.svg)](https://vika787.github.io/RePlanMem/) | arXiv<br>2026-10-15 | Uses disagreement in future action predictions to trigger keyframe writes and reduce redundant history. |
 | [Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution](https://arxiv.org/abs/2610.19495v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.19495v1) [![Web](../assets/link-web.svg)](https://robota-ai.github.io/robota-embed/) | arXiv<br>2026-10-14 | Jointly embeds vision, language, and actions to retrieve useful continuations and grow task-local experience memory. |
 | [RESETTLE: Robotic Recovery through Disagreement-Triggered Retrieval and Efficient Corrective Control](https://arxiv.org/abs/2610.12185v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.12185v1) [![GitHub stars](https://img.shields.io/github/stars/JIA-Lab-research/RESETTLE.svg?style=social&label=Star)](https://github.com/JIA-Lab-research/RESETTLE) | arXiv<br>2026-10-08 | Triggers demonstration retrieval from action disagreement, applies guarded corrective control, then returns execution to the frozen policy. |
@@ -265,7 +268,7 @@ Subtask progress scratchpads, real-time chunk prefix locking, prior motor-intent
 
 <a id="vla--tracks-tactile"></a>
 
-### ✋ 3D Tracks & Tactile Buffers · 32
+### ✋ 3D Tracks & Tactile · 32
 
 Explicit 2D/3D point-track histories, out-of-frustum workspace geometry, and 100–500 Hz force/tactile ring buffers.
 
@@ -338,7 +341,7 @@ Video-to-action policies and predictive spatiotemporal co-training that reshape 
 
 <a id="wam--clean-obs-kv"></a>
 
-### ⚡ Clean-Observation KV & VAE · 8
+### ⚡ Clean-Obs KV & VAE · 8
 
 Closed-loop WAM caches separating clean (σ=0) verified camera KV from speculative rollout tokens alongside contiguous causal 3D Video-VAE streams.
 
@@ -355,9 +358,9 @@ Closed-loop WAM caches separating clean (σ=0) verified camera KV from speculati
 
 <a id="wam--event-banks"></a>
 
-### 📦 Event-Gated & Utility Banks · 9
+### 📦 Event & Utility Banks · 10
 
-Sparse 4D memory, skill-boundary task latents, Perceiver retrospective resampling, and utility-gated historical WAM banks.
+Sparse 4D memory, event-boundary anchors with gist tokens, Perceiver retrospective resampling, and utility-gated historical WAM banks.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
@@ -365,6 +368,7 @@ Sparse 4D memory, skill-boundary task latents, Perceiver retrospective resamplin
 | [RM-WAM: Reliable Memory-Augmented World Action Models for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2610.15305v2) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.15305v2) | arXiv<br>2026-10-11 | Learns historical utility and gates recent visual evidence and longer-term events into a world-action model. |
 | [Memory as Plans: World-Action Modeling with Memory-Grounded Planning](https://arxiv.org/abs/2609.11561v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2609.11561v1) [![Web](../assets/link-web.svg)](https://sizhezhao.github.io/projects/MaP-WAM/) | arXiv<br>2026-09-10 | Stores completed segments and turns them into compact language-visual plans for a bounded action executor. |
 | [DIM-WAM: World-Action Modeling with Diverse Historical Event Memory](https://arxiv.org/abs/2606.27677v2) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.27677v2) [![Web](../assets/link-web.svg)](https://wangkai-casia.github.io/dim-wam) | arXiv<br>2026-06-26 | Extracts observed events into multiple banks with similarity merging, temporal coding, and progress supervision. |
+| [MemoryWAM: Efficient World Action Modeling with Persistent Memory](https://arxiv.org/abs/2606.20562) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.20562) | arXiv<br>2026-06-18 | Combines local sliding windows, event-boundary anchor frames, and compact gist tokens to maintain persistent context in WAMs at sub-linear cost. |
 | [MemoryVAM: Integrating Memory into Video Action Model for Robot Manipulation](https://arxiv.org/abs/2606.20679v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.20679v1) [![Web](../assets/link-web.svg)](https://MemoryVAM.github.io/) | arXiv<br>2026-06-13 | Compresses history with a retrospective encoder and completion gating for video and action prediction. |
 | [HiMem-WAM: Hierarchical Memory-Gated World Action Models for Robotic Manipulation](https://arxiv.org/abs/2606.10363v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.10363v1) | arXiv<br>2026-06-09 | Uses hierarchical motion-skill latents and writes compact task state at skill boundaries. |
 | [F1: A Vision-Language-Action Model Bridging Understanding and Generation to Actions](https://arxiv.org/abs/2509.06951) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2509.06951) [![GitHub stars](https://img.shields.io/github/stars/InternRobotics/F1-VLA.svg?style=social&label=Star)](https://github.com/InternRobotics/F1-VLA) | arXiv<br>2025-09-08 | Bridges multimodal understanding, visual foresight memory generation, and continuous action decoding inside a Mixture-of-Transformers VLA/WAM. |
@@ -373,12 +377,13 @@ Sparse 4D memory, skill-boundary task latents, Perceiver retrospective resamplin
 
 <a id="wam--spatial-object"></a>
 
-### 🧊 3D/4D & Object-Centric WAM · 10
+### 🧊 3D/4D & Object WAM · 11
 
-Wrist-centric 4D surfels, persistent 3D volumetric maps, action-conditioned 3D Gaussian Splatting, and object-slot world-action dynamics.
+Wrist-centric 4D surfels, persistent 3D pointmaps with tactile dynamics, action-conditioned 3D Gaussian Splatting, and object-slot WAMs.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://arxiv.org/abs/2612.01086) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2612.01086) | arXiv<br>2026-12-01 | Jointly predicts future RGB images, 3D pointmaps, DINO semantics, tactile signals, and robot actions within a unified contact-aware WAM. |
 | [GLAM: Training a latent world model over global spatiotemporal memory for active exploration and navigation](https://arxiv.org/abs/2609.14561v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2609.14561v1) | arXiv<br>2026-09-13 | Predicts future map representations and navigation waypoints from global spatiotemporal memory, goals, and robot pose. |
 | [Modeling What Changes: Sparse, Residual World Models for Object-Centric Manipulation](https://arxiv.org/abs/2609.02046v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2609.02046v1) | arXiv<br>2026-09-02 | Uses change gates and residual updates to modify object state selectively while retaining unchanged information. |
 | [4DGS-WAM: Bridging Past and Future with an Object-Centric World Action Model based on 4D Gaussian Splatting](https://arxiv.org/abs/2608.25956v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.25956v1) | arXiv<br>2026-08-26 | Separates reusable static Gaussian backgrounds from action-driven dynamic objects to connect persistent scenes with future prediction. |
@@ -392,7 +397,7 @@ Wrist-centric 4D surfels, persistent 3D volumetric maps, action-conditioned 3D G
 
 <a id="wam--rollout-distilled"></a>
 
-### 🔮 Lookahead & Distilled WAM · 10
+### 🔮 Lookahead & Distilled · 10
 
 Action-conditioned candidate rollout planning (quarantined from hardware receipts) and WAM-to-VLA predictive rehearsal or attention distillation.
 
@@ -415,11 +420,11 @@ Action-conditioned candidate rollout planning (quarantined from hardware receipt
 
 ## 🧠 VLM Foundations
 
-Foundational memory mechanisms in vision-language models (VLMs) and digital agents that underpin System 2 robotics: long-context & visual token compression, KV-cache eviction & streaming sessions, multimodal RAG & lifelong VLMs, digital agent memory lifecycles, and surveys.
+Foundational memory mechanisms in vision-language models (VLMs), digital agents, and self-improving harnesses that underpin System 2 robotics: visual token compression, KV-cache eviction & streaming sessions, multimodal RAG & lifelong VLMs, runtime agent memory, harness optimization & recursive self-improvement (RSI) memory, and surveys.
 
 <a id="vlm--long-compressed"></a>
 
-### 🖼️ Visual Compression & Long-Context · 8
+### 🖼️ Visual Compression · 8
 
 Context-parallel million-token VLMs, Perceiver/Q-Former resamplers, and query-guided multiscale video token compression.
 
@@ -436,12 +441,14 @@ Context-parallel million-token VLMs, Perceiver/Q-Former resamplers, and query-gu
 
 <a id="vlm--kv-streaming"></a>
 
-### 🌊 KV-Cache & Streaming Session · 20
+### 🌊 KV & Streaming · 22
 
-Modality-aware KV eviction, merging, and 2-bit quantization, online streaming video memory bridges, and foundational sequence memory.
+Modality-aware KV eviction, quantization, static-dynamic KV planning stores, pixel-level streaming KV reuse, and sequence memory.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [StreamEmbed: Real-Time Indexing from Pixels for Screenshot Retrieval](https://arxiv.org/abs/2611.18516) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.18516) | arXiv<br>2026-11-13 | Indexes continuous screen streams in real time directly from pixels by combining spatial duplicate-block pruning with cross-frame temporal KV reuse. |
+| [KEEP: A KV-Cache-Centric Memory Management System for Efficient Embodied Planning](https://arxiv.org/abs/2602.23592) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2602.23592) [![GitHub stars](https://img.shields.io/github/stars/PKU-SEC-Lab/KEEP_Embodied_Memory.svg?style=social&label=Star)](https://github.com/PKU-SEC-Lab/KEEP_Embodied_Memory) | arXiv<br>2026-02-27 | Accelerates memory-augmented embodied planning via static-dynamic KV memory partitioning, selective multi-hop recomputation, and layer-balanced loading. |
 | [StreamMem: Query-Agnostic KV Cache Memory for Streaming Video Understanding](https://arxiv.org/abs/2508.15717) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2508.15717) | arXiv<br>2025-08-21 | Maintains a bounded query-agnostic KV cache for streaming video via chat-template proxy attention and diversity merging. |
 | [MadaKV: Adaptive Modality-Perception KV Cache Eviction for Efficient Multimodal Long-Context Inference](https://arxiv.org/abs/2506.15724) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2506.15724) | arXiv<br>2025-06-19 | Adapts KV-cache eviction budgets across layers and heads according to dynamic modality perception preferences. |
 | [AKVQ-VL: Attention-Aware KV Cache Adaptive 2-Bit Quantization for Vision-Language Models](https://arxiv.org/abs/2501.15021) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2501.15021) | arXiv<br>2025-01-25 | Applies attention-aware adaptive 2-bit KV cache quantization tailored to visual token distributions in VLMs. |
@@ -465,12 +472,13 @@ Modality-aware KV eviction, merging, and 2-bit quantization, online streaming vi
 
 <a id="vlm--rag-lifelong"></a>
 
-### 🔍 Multimodal RAG & Lifelong VLM · 11
+### 🔍 MM-RAG & Lifelong · 12
 
-Vision-native patch/document RAG stores, hippocampal audiovisual indexing, VLM weight editing, and forgetting-curve lifelong VLMs.
+Vision-native patch/document RAG, modality-routed multimodal retrieval, hippocampal audiovisual indexing, and lifelong VLMs.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [V-Mem: Modality-Routed Retrieval for Long-Term Multimodal Agentic Memory](https://arxiv.org/abs/2608.01543) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.01543) | arXiv<br>2026-08-02 | Routes multimodal conversational queries across visual and textual memory channels without costly offline graph extraction or model fine-tuning. |
 | [AtlasVA: Self-Evolving Visual Skill Memory for Teacher-Free VLM Agents](https://arxiv.org/abs/2605.17933) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2605.17933) | arXiv<br>2026-05-20 | Evolves a persistent visual skill memory from interaction trajectories for teacher-free multimodal VLM agents. |
 | [HippoMM: Hippocampal-Inspired Multimodal Memory for Long Audiovisual Event Understanding](https://arxiv.org/abs/2504.10739) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2504.10739) | arXiv<br>2025-04-15 | Models hippocampal pattern separation and consolidation over continuous audiovisual streams for long-horizon event recall. |
 | [VisRAG: Vision-Based Retrieval-Augmented Generation on Multi-Modality Documents](https://arxiv.org/abs/2410.10594) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2410.10594) [![GitHub stars](https://img.shields.io/github/stars/OpenBMB/VisRAG.svg?style=social&label=Star)](https://github.com/OpenBMB/VisRAG) | ICLR 2025<br>2024-10-14 | Embeds and retrieves raw multimodal document images directly via VLMs instead of lossy text-parsing RAG pipelines. |
@@ -485,28 +493,25 @@ Vision-native patch/document RAG stores, hippocampal audiovisual indexing, VLM w
 
 <a id="vlm--agent-memory"></a>
 
-### 💭 Agent Memory & Lifecycle · 29
+### 💭 Agent Memory · 26
 
-Virtual context paging, entity & bi-temporal graphs, RL/utility memory managers, proactive silence vs. injection, and skill retirement.
+Runtime task-solving memory: virtual context paging, temporal knowledge graphs, RL/utility memory managers, and programmatic read-time video REPLs.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
-| [Discovering Effective Agent Memory Designs through Program Evolution](https://arxiv.org/abs/2611.17068v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.17068v1) [![GitHub stars](https://img.shields.io/github/stars/ash-ding/MAPE.svg?style=social&label=Star)](https://github.com/ash-ding/MAPE) | arXiv<br>2026-11-12 | Evolves memory programs while preserving raw evidence and composing retrieval for each query. |
+| [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.41408) | arXiv<br>2026-11-30 | Defers video memory consolidation to read time, training a root VLM to filter multi-day transcripts and inspect raw frames via code in a persistent Python REPL. |
 | [MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents](https://arxiv.org/abs/2611.15600v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.15600v1) | arXiv<br>2026-11-11 | Learns memory utility from counterfactual interventions instead of relying solely on semantic relevance. |
 | [DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory](https://arxiv.org/abs/2611.15729v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.15729v1) | arXiv<br>2026-11-11 | Preserves conflicting temporal evidence in a provenance graph and resolves identity and validity at read time. |
 | [Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents](https://arxiv.org/abs/2611.14320v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.14320v1) [![GitHub stars](https://img.shields.io/github/stars/yukyeongleee/wikitrace.svg?style=social&label=Star)](https://github.com/yukyeongleee/wikitrace) | arXiv<br>2026-11-10 | Links distilled lessons to original trajectories so agents can inspect and correct misleading experience. |
 | [Can LLM Agents Organize Their Own Memory?](https://arxiv.org/abs/2611.11929v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.11929v1) [![GitHub stars](https://img.shields.io/github/stars/Qi202/SoMem.svg?style=social&label=Star)](https://github.com/Qi202/SoMem) | arXiv<br>2026-11-09 | Lets agents organize linked memory documents while retaining evidence and validating updates. |
-| [JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning](https://arxiv.org/abs/2611.11499v1) ◇ | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.11499v1) | arXiv<br>2026-11-08 | Jointly optimizes model and executable harness policies rather than adapting either in isolation. |
 | [Who Schedules Agent Memory? A Sidecar Approach to Long-Horizon Tasks](https://arxiv.org/abs/2611.00779v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.00779v1) | arXiv<br>2026-10-31 | Separates memory scheduling from task execution through event hooks and speculative retrieval. |
-| [Harnessing LLMs as Agents: What Does It Cost?](https://arxiv.org/abs/2610.02488v2) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.02488v2) | arXiv<br>2026-10-01 | Models agent resource costs including context transfer, storage, calls, recomputation, and checking. |
 | [How a robot remembers](https://videodb.io/blog/how-a-robot-remembers) ◇ | [![Paper](../assets/link-paper.svg)](https://videodb.io/blog/how-a-robot-remembers) | Report<br>2026-09-01 | Advocates three-part indexed multimodal memory decoupling lightweight search keys, compact payloads, and raw video pointers. |
 | [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents](https://arxiv.org/abs/2607.08716) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2607.08716) | arXiv<br>2026-07-10 | Decouples continuous background memory bank curation from selective step-level decisions to inject a reminder or stay silent. |
 | [Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning](https://arxiv.org/abs/2605.10923) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2605.10923) | arXiv<br>2026-05-15 | Manages dynamic skill creation, refinement, and leave-one-out retirement to prevent library bloat during agentic RL. |
-| [AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents](https://arxiv.org/abs/2605.13357v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2605.13357v1) | arXiv<br>2026-05-13 | Defines runtime responsibilities for task state, tools, observation, verification, permissions, and intervention records. |
+| [Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents](https://arxiv.org/abs/2604.14004) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2604.14004) | arXiv<br>2026-04-15 | Studies how experiential memories acquired by coding agents in one task domain can be abstracted and transferred across heterogeneous domains. |
 | [MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents](https://arxiv.org/abs/2602.02474) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2602.02474) | arXiv<br>2026-02-03 | Frames memory extraction, consolidation, and pruning routines themselves as learnable and evolvable agent skills. |
 | [MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2601.03192) | arXiv<br>2026-01-06 | Learns Q-value utility scores over episodic memory entries via reinforcement learning while keeping the LLM backbone frozen. |
 | [SimpleMem: Efficient Lifelong Memory for LLM Agents](https://arxiv.org/abs/2601.02553v3) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2601.02553v3) [![GitHub stars](https://img.shields.io/github/stars/aiming-lab/SimpleMem.svg?style=social&label=Star)](https://github.com/aiming-lab/SimpleMem) | arXiv<br>2026-01-05 | Combines structured semantic compression, online synthesis, and query-aware retrieval for persistent agent memory. |
-| [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618v3) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2510.04618v3) | ICLR 2026<br>2025-10-06 | Maintains an evolving strategy playbook through generation, reflection, and incremental consolidation. |
 | [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](https://arxiv.org/abs/2509.25140) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2509.25140) | arXiv<br>2025-09-29 | Distills generalizable reasoning strategies from both successful and failed agent trajectories to scale test-time self-evolving memory. |
 | [Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning](https://arxiv.org/abs/2508.19828) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2508.19828) | arXiv<br>2025-08-27 | Trains reinforcement-learning policies for explicit ADD, UPDATE, DELETE, and NOOP operations over external agent memory. |
 | [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](https://arxiv.org/abs/2504.19413v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2504.19413v1) | arXiv<br>2025-04-28 | Extracts, consolidates, and retrieves conversational facts, with an additional graph-based representation. |
@@ -521,9 +526,35 @@ Virtual context paging, entity & bi-temporal graphs, RL/utility memory managers,
 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366v4) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2303.11366v4) | arXiv<br>2023-03-20 | Carries textual reflections derived from task feedback across attempts without updating model weights. |
 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629v3) ◇ | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2210.03629v3) [![GitHub stars](https://img.shields.io/github/stars/ysymyth/ReAct.svg?style=social&label=Star)](https://github.com/ysymyth/ReAct) [![Web](../assets/link-web.svg)](https://react-lm.github.io) | ICLR<br>2022-10-06 | Interleaves reasoning and actions so environmental feedback can revise subsequent decisions. |
 
+<a id="vlm--harness-rsi"></a>
+
+### 🧬 Harness & RSI Memory · 17
+
+Optimizer-facing Self-Improvement Memory (SIM), causal edit graphs, gene banks, raw-trace harness search, and recursive policy–harness co-evolution.
+
+| Paper | Link | Pub. & Date | TL;DR |
+|:---|:---:|:---:|:---|
+| [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2612.02442) [![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand.svg?style=social&label=Star)](https://github.com/microsoft/FreeHand) | arXiv<br>2026-12-01 | Shows rigid preset harnesses and forced compaction rules constrain frontier models, proposing Freehand with an agent-controlled shell and editable memory transcript. |
+| [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.36706) | arXiv<br>2026-11-26 | Co-evolves a personal memory-manager policy with its RL training harness via failure diagnosis and validation-gated harness revisions. |
+| [Self-Improvement Memory Enables Continual Recursive Self-Improvement](https://arxiv.org/abs/2611.18856) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.18856) | arXiv<br>2026-11-13 | Introduces Self-Improvement Memory (SIM) for the harness optimizer, recording edit rationales, predicted/observed outcomes, and evaluation contexts across models and benchmarks. |
+| [Discovering Effective Agent Memory Designs through Program Evolution](https://arxiv.org/abs/2611.17068v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.17068v1) [![GitHub stars](https://img.shields.io/github/stars/ash-ding/MAPE.svg?style=social&label=Star)](https://github.com/ash-ding/MAPE) | arXiv<br>2026-11-12 | Evolves memory programs while preserving raw evidence and composing retrieval for each query. |
+| [JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning](https://arxiv.org/abs/2611.11499v1) ◇ | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.11499v1) | arXiv<br>2026-11-08 | Jointly optimizes model and executable harness policies rather than adapting either in isolation. |
+| [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858) ◇ | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.25858) | arXiv<br>2026-10-19 | Audits whether self-evolving LLM agents retain earlier skills and memories as new tools, workflows, and task distributions arrive sequentially. |
+| [Recurrent Harness for Agentic Continual Learning](https://arxiv.org/abs/2610.12668) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.12668) | arXiv<br>2026-10-08 | Maintains a recurrent harness state across non-stationary task streams to support online continual adaptation without catastrophic forgetting. |
+| [Causal Improvement Graph for Agentic Harness Optimization](https://arxiv.org/abs/2610.05039) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.05039) | arXiv<br>2026-10-04 | Constructs a Causal Improvement Graph tracking dependencies and causal effects among historical harness edits to guide subsequent optimization. |
+| [Harnessing LLMs as Agents: What Does It Cost?](https://arxiv.org/abs/2610.02488v2) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.02488v2) | arXiv<br>2026-10-01 | Models agent resource costs including context transfer, storage, calls, recomputation, and checking. |
+| [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2609.24972) [![GitHub stars](https://img.shields.io/github/stars/google-research/rrsi.svg?style=social&label=Star)](https://github.com/google-research/rrsi) | arXiv<br>2026-09-21 | Regularizes recursive self-improvement of prompts, tools, memory, and context management to prevent overfitting and complexity bloat across iterations. |
+| [Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories](https://arxiv.org/abs/2608.02276) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.02276) | arXiv<br>2026-08-03 | Trains an RL policy on agent failure trajectories to edit executable runtime harnesses without modifying frozen task-model weights. |
+| [HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution](https://arxiv.org/abs/2607.13683) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2607.13683) | arXiv<br>2026-07-15 | Maintains a semantic gene bank of verified prompt, tool, and memory harness modules for gated recombination and self-evolution. |
+| [Self-Harness: Harnesses That Improve Themselves](https://arxiv.org/abs/2606.09498) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.09498) | arXiv<br>2026-06-08 | Mines recurring failure weaknesses from interaction logs to propose and regression-validate model-specific harness improvements. |
+| [AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents](https://arxiv.org/abs/2605.13357v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2605.13357v1) | arXiv<br>2026-05-13 | Defines runtime responsibilities for task state, tools, observation, verification, permissions, and intervention records. |
+| [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2604.25850) | arXiv<br>2026-04-28 | Makes coding-agent harness components and edit-level predicted vs. observed task outcomes explicitly observable to drive automatic harness evolution. |
+| [Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2603.28052) [![GitHub stars](https://img.shields.io/github/stars/stanford-iris-lab/meta-harness-tbench2-artifact.svg?style=social&label=Star)](https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact) | arXiv<br>2026-03-30 | Optimizes context, retrieval, and memory harness code end-to-end via an agentic proposer reading a filesystem of prior implementations, execution traces, and scores. |
+| [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618v3) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2510.04618v3) | ICLR 2026<br>2025-10-06 | Maintains an evolving strategy playbook through generation, reflection, and incremental consolidation. |
+
 <a id="vlm--surveys"></a>
 
-### 📚 Foundations & Surveys · 12
+### 📚 Foundations & Surveys · 14
 
 Neurobiological framing, System 0/1/2 autonomy roadmaps, and surveys across VLM memory, agentic externalization, and recursive self-improvement.
 
@@ -533,7 +564,9 @@ Neurobiological framing, System 0/1/2 autonomy roadmaps, and surveys across VLM 
 | [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.18359) | arXiv<br>2026-11-14 | Defines the System 0 / System 1 / System 2 robotic control hierarchy, L1-L4 autonomy roadmap, and physical capped scaling. |
 | [When the Past Shapes Action: Understanding Embodied Memory](https://arxiv.org/abs/2610.41688v1) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.41688v1) | arXiv<br>2026-10-30 | Organizes embodied memory by information requirements and architecture while distinguishing memory use from task success. |
 | [Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677v1) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.29677v1) [![Web](../assets/link-web.svg)](https://physical2rsi.github.io/) | arXiv<br>2026-10-21 | Distinguishes robot behavior improvement from improvements to the process that generates future improvements. |
+| [Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use](https://arxiv.org/abs/2610.30108) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.30108) [![GitHub stars](https://img.shields.io/github/stars/showlab/Awesome-Multimodal-Embodied-Agent.svg?style=social&label=Star)](https://github.com/showlab/Awesome-Multimodal-Embodied-Agent) | arXiv<br>2026-10-21 | Unifies computer-use and robot-use multimodal agents through Perceive, Anticipate, Plan, Act, and Verify (PAPAV), contrasting digital and physical constraints. |
 | [From Sliding Windows to Self-evolving Lifelong Memory: A Dual-perspective Survey of Memory Paradigms for Long-Horizon Robotics VLA Models](https://arxiv.org/abs/2610.23319v1) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.23319v1) | arXiv<br>2026-10-16 | Surveys VLA memory by scope and persistence, comparing sliding windows with increasingly durable, evolving architectures. |
+| [Towards Agentic Robots: Model, Data, Environment, and Harness](https://arxiv.org/abs/2610.20442) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.20442) [![GitHub stars](https://img.shields.io/github/stars/chonghanqin/Awesome-Agentic-Robots.svg?style=social&label=Star)](https://github.com/chonghanqin/Awesome-Agentic-Robots) | arXiv<br>2026-10-14 | Organizes research on agentic robots across four pillars—Model, Data, Environment, and Harness—within a 17-category taxonomy. |
 | [Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills](https://arxiv.org/abs/2608.01851v1) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.01851v1) | arXiv<br>2026-08-03 | Compares robot learning in weights with executable skills and their mechanisms for continual improvement. |
 | [Memory in Vision-Language Models: Taxonomy, Mechanisms, and Applications](https://www.preprints.org/manuscript/202607.1539) 📚 | [![Paper](../assets/link-paper.svg)](https://www.preprints.org/manuscript/202607.1539) [![GitHub stars](https://img.shields.io/github/stars/Xzcv-hub/Awesome-Memory-in-VLM.svg?style=social&label=Star)](https://github.com/Xzcv-hub/Awesome-Memory-in-VLM) | Preprints 2026<br>2026-07-15 | Organizes vision-language model memory along When, Where, What, and How across eight architectural archetypes. |
 | [Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering](https://arxiv.org/abs/2604.08224v1) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2604.08224v1) | arXiv<br>2026-04-09 | Reviews how memory, skills, interaction protocols, and harnesses externalize agent capabilities. |
@@ -590,12 +623,14 @@ Timestamped and pose-indexed egocentric video/summary archives with perceptual-s
 
 <a id="agentic--dynamic-3d-graph"></a>
 
-### 🗺️ Dynamic 3D Scene Graphs · 44
+### 🗺️ Dynamic 3D Graphs · 46
 
-Open-vocabulary 3D voxel maps and hierarchical scene graphs incorporating belief uncertainty and active physical re-observation.
+Open-vocabulary 3D voxel maps, self-auditing spatial maps, and scene graphs incorporating belief uncertainty and active re-observation.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [AuditMap: Self-Auditing Spatial Video Agents with Persistent Map](https://arxiv.org/abs/2612.00260) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2612.00260) [![GitHub stars](https://img.shields.io/github/stars/weixingW/AuditMap.svg?style=social&label=Star)](https://github.com/weixingW/AuditMap) | arXiv<br>2026-11-30 | Maintains a persistent spatial map over video streams so VLM agents can cross-audit geometric tool outputs and reject misgrounded object measurements. |
+| [SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://arxiv.org/abs/2611.29912) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.29912) | arXiv<br>2026-11-23 | Constructs structured map-grounded spatial memory for agentic navigation across multiple sessions and sequential object-goal queries. |
 | [Compass 1: Towards Open-World and Persistent Embodied Navigation from Monocular RGB Videos](https://arxiv.org/abs/2611.12087v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.12087v1) [![Web](../assets/link-web.svg)](https://www.archon.tech/research/compass1) | arXiv<br>2026-11-09 | Pairs sparse visual history with an explicit history map and supervision for persistent navigation. |
 | [Fast and Reliable Open-Vocabulary Object Search with Absence Detection from Robot Memory](https://arxiv.org/abs/2611.07493v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.07493v1) | arXiv<br>2026-11-05 | Separates fast memory retrieval from visual verification to detect both object presence and absence. |
 | [SPARK: Self-Correcting Embodied Memory via Physical Re-Observation](https://arxiv.org/abs/2611.00344v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.00344v1) | arXiv<br>2026-10-30 | Repairs embodied memory through targeted physical re-observation and selective knowledge-base merging. |
@@ -643,12 +678,15 @@ Open-vocabulary 3D voxel maps and hierarchical scene graphs incorporating belief
 
 <a id="agentic--revisable-ledger"></a>
 
-### 📋 Revisable Ledgers & Layered Control · 38
+### 📋 Revisable Ledgers · 42
 
-Receipt-verified subtask DAGs, dependency-linked belief retraction, and asynchronous System 2-to-System 1 visual/language cue handoffs.
+Receipt-verified subtask ledgers, dependency-linked belief retraction, on-call System 2 monitors, and System 2-to-System 1 visual/dream cues.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2612.02446) | arXiv<br>2026-12-01 | Lets high-level reasoning agents steer fast robotic world-action models by selectively reading and rewriting predicted visual future rollouts in out-of-distribution states. |
+| [Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.30550) [![GitHub stars](https://img.shields.io/github/stars/polyadic-research/roboharness0.svg?style=social&label=Star)](https://github.com/polyadic-research/roboharness0) | arXiv<br>2026-11-23 | Decouples a high-level VLM cognitive brain from frozen VLA skill execution with subtask state tracking, 3D progress metrics, and failure recovery. |
+| [Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2611.26341) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.26341) | arXiv<br>2026-11-19 | Uses a lightweight online task-state monitor to trigger slow VLM reasoning only at subtask transitions, anomalies, or recovery points. |
 | [HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness](https://arxiv.org/abs/2611.08039v1) ◇ | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.08039v1) [![Web](../assets/link-web.svg)](https://hitch.axell.top/) | arXiv<br>2026-11-05 | Connects visual point selection to whole-body motion through a learned tracker and interface-specific training. |
 | [HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](https://arxiv.org/abs/2611.02660v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.02660v1) [![Web](../assets/link-web.svg)](https://kimspacehuni.github.io/HeLM/) | arXiv<br>2026-11-02 | Maintains hierarchical language memory through event detection and event-triggered updates across manipulation episodes. |
 | [FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation](https://arxiv.org/abs/2611.04080v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.04080v1) [![Web](../assets/link-web.svg)](https://williamshen-nz.github.io/feijoa/) | arXiv<br>2026-11-02 | Grounds instructions against posed scans and verifies skill preconditions and effects during mobile manipulation. |
@@ -667,6 +705,7 @@ Receipt-verified subtask DAGs, dependency-linked belief retraction, and asynchro
 | [τ_0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](https://arxiv.org/abs/2608.16885v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.16885v1) [![GitHub stars](https://img.shields.io/github/stars/sii-research/tau-0-vla.svg?style=social&label=Star)](https://github.com/sii-research/tau-0-vla) [![Web](../assets/link-web.svg)](https://tau0-vla.github.io/) | arXiv<br>2026-08-17 | Uses execution memory for subtask proposals and world-model-guided search with perturbed progress-memory training. |
 | [Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory](https://arxiv.org/abs/2608.16889v3) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.16889v3) | arXiv<br>2026-08-17 | Records subtask entry and exit conditions to preserve useful state across skill transitions. |
 | [Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments](https://arxiv.org/abs/2608.04933v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2608.04933v1) | arXiv<br>2026-08-05 | Separates world facts from task agendas and grounds each active goal in remembered objects, evidence, and execution constraints. |
+| [ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory](https://arxiv.org/abs/2607.10350) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2607.10350) | arXiv<br>2026-07-11 | Provides a cross-embodiment robotic Agent OS combining multi-stage verification with a Universal Multi-modal Graph Memory over dialogue, space, and time. |
 | [Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents](https://arxiv.org/abs/2607.08448v5) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2607.08448v5) [![GitHub stars](https://img.shields.io/github/stars/RLinf/RPent.svg?style=social&label=Star)](https://github.com/RLinf/RPent) | arXiv<br>2026-07-09 | Stores traces, success rules, and failure models to coordinate retryable frozen-VLA primitives with planning and recovery. |
 | [HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control](https://arxiv.org/abs/2607.03449v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2607.03449v1) | arXiv<br>2026-07-03 | Separates fast execution, working-memory maintenance, and slower planning with explicit cross-modal knowledge additions, revisions, and deletions. |
 | [VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation](https://arxiv.org/abs/2606.07723v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2606.07723v1) [![Web](../assets/link-web.svg)](https://chicychen.github.io/VoLo/) | arXiv<br>2026-06-05 | Orchestrates interruptible VLA/WAM tools, perception, and motion primitives within an online physical feedback loop. |
@@ -690,12 +729,15 @@ Receipt-verified subtask DAGs, dependency-linked belief retraction, and asynchro
 
 <a id="agentic--skills-reflection"></a>
 
-### 🔄 Skills & Reflective Curation · 32
+### 🔄 Skills & Reflection · 35
 
-Pre/post-condition guarded robotic skill libraries, cross-trial failure diagnosis, and experience-driven policy adaptation.
+Externally verified episodic-procedural matrices, pre/post-condition guarded robotic skill libraries, and cross-trial failure diagnosis.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving](https://arxiv.org/abs/2611.39431) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.39431) [![GitHub stars](https://img.shields.io/github/stars/RoboAgentLab/RoboAgentLab.svg?style=social&label=Star)](https://github.com/RoboAgentLab/RoboAgentLab) | arXiv<br>2026-11-29 | Introduces an Act–Build–Evolve taxonomy and open pi-based platform where coding agents invoke, synthesize, and iteratively refine physical robot skills. |
+| [Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572) 📚 | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.39572) [![GitHub stars](https://img.shields.io/github/stars/Agentic-Robotics/Agentic-Robotics.svg?style=social&label=Star)](https://github.com/Agentic-Robotics/Agentic-Robotics) | arXiv<br>2026-11-29 | Surveys agentic robotics functionally across perception and state representation, action interfaces, planning/control coordination, and experience-driven evolution. |
+| [A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots](https://arxiv.org/abs/2611.20230) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.20230) | arXiv<br>2026-11-15 | Combines a delta-rule associative procedure finder with ordered goal-step records, admitting episodes only when confirmed by external verification. |
 | [HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse](https://arxiv.org/abs/2611.16487v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.16487v1) | arXiv<br>2026-11-12 | Reconciles reusable KV states with changing declarative, procedural, and working memories. |
 | [DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution](https://arxiv.org/abs/2611.04226v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.04226v1) | arXiv<br>2026-11-03 | Uses phase evidence and preconditions to select local recovery, program reuse, or terminal replanning. |
 | [Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation](https://arxiv.org/abs/2610.41320v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.41320v1) | arXiv<br>2026-10-30 | Retains applicability-conditioned lessons from physical execution to guide frozen-model manipulation. |
@@ -739,12 +781,16 @@ Robot-Use Agents (RUAs) treating physical robots as perception-and-actuation too
 
 <a id="rua--direct-control"></a>
 
-### 🎯 Direct-Control & TAMP RUAs · 12
+### 🎯 Direct-Control RUAs · 16
 
-General reasoning VLMs operating physical robots directly via 6-DoF pose, perception, and belief-space TAMP tool interfaces.
+General reasoning VLMs operating physical robots directly via 6-DoF pose, 3D perception, belief-space TAMP, and force-guarded tool interfaces.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.34778) | arXiv<br>2026-11-25 | Conducts a large-scale study (X-Harness) on how VLM robot-use agents should interface with, monitor, and recover 15 frozen VLA and WAM policies. |
+| [Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.29377) [![GitHub stars](https://img.shields.io/github/stars/NTUMARS/Contact-Harness.svg?style=social&label=Star)](https://github.com/NTUMARS/Contact-Harness) | arXiv<br>2026-11-22 | Equips frozen VLM agents with force/tactile state grounding and compliant force-guarded skill primitives for zero-shot contact-rich manipulation. |
+| [ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.21099) [![GitHub stars](https://img.shields.io/github/stars/showlab/ForceHarness.svg?style=social&label=Star)](https://github.com/showlab/ForceHarness) | arXiv<br>2026-11-16 | Provides API-only frontier models with self-terminating force-control tools and translates high-rate force traces into interpretable physical state summaries. |
+| [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.18562) [![GitHub stars](https://img.shields.io/github/stars/mit-han-lab/pear.svg?style=social&label=Star)](https://github.com/mit-han-lab/pear) | arXiv<br>2026-11-13 | Post-trains open reasoning VLMs via simulation robot-use RL (PEAR) to natively read camera/robot states and output 6-DoF end-effector poses. |
 | [Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot](https://arxiv.org/abs/2611.16632v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.16632v1) | arXiv<br>2026-11-12 | Combines guarded atomic actions with a continuous visual narrator for long-horizon real-robot control. |
 | [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.16009v1) [![GitHub stars](https://img.shields.io/github/stars/ZefanW/JustRUA.svg?style=social&label=Star)](https://github.com/ZefanW/JustRUA) [![Web](../assets/link-web.svg)](https://zefanw.github.io/JustRUA) | arXiv<br>2026-11-11 | Separates history, action termination, experience reuse, and geometry within one robot-use evaluation framework. |
 | [On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.09892v1) [![Web](../assets/link-web.svg)](https://apple-aiml-research.github.io/ml-amp/) | arXiv<br>2026-11-06 | Studies generalist manipulation through a shared tool harness and cross-episode persistent memory. |
@@ -760,12 +806,21 @@ General reasoning VLMs operating physical robots directly via 6-DoF pose, percep
 
 <a id="rua--evolving-harness"></a>
 
-### 🧬 Evolving Memory Harnesses · 17
+### 🛠️ Evolving Harnesses · 26
 
-Harnesses that inspect failed physical rollouts to autonomously rewrite memory adapters, streaming ledgers, recovery code, and review schedules.
+Physical RSI harnesses that inspect rollouts to autonomously evolve memory adapters, task topologies, persistence gates, and recovery routines.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.39595) | arXiv<br>2026-11-29 | Evaluates six levels of physical recursive self-improvement when a robot agent can modify its own textual harness under static safety and validation gates. |
+| [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.33915) [![GitHub stars](https://img.shields.io/github/stars/ZeyangGuan/SEEK-Agentic-Robot-Manipulation.svg?style=social&label=Star)](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation) | arXiv<br>2026-11-25 | Extracts and retains verified action-effect knowledge and executable manipulation procedures across trials so frozen models self-improve during deployment. |
+| [RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.34675) [![GitHub stars](https://img.shields.io/github/stars/kaiknower/RoboEvo2.svg?style=social&label=Star)](https://github.com/kaiknower/RoboEvo2) | arXiv<br>2026-11-25 | Alternates between evolving an agentic harness from VLA failures and distilling verified harness recovery trajectories back into the VLA policy. |
+| [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.33739) | arXiv<br>2026-11-25 | Introduces two-level persistence governance for Code-as-Policy RUAs, gating both intra-episode step commits and cross-episode skill promotion. |
+| [ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](https://arxiv.org/abs/2611.31053) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.31053) [![GitHub stars](https://img.shields.io/github/stars/xuyicheng-zju/ReWeave.svg?style=social&label=Star)](https://github.com/xuyicheng-zju/ReWeave) | arXiv<br>2026-11-23 | Discovers emergent physical task dependency graphs from interaction rollouts to jointly optimize the robot harness and meta-distill cross-task priors. |
+| [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.27499) | arXiv<br>2026-11-20 | Applies recursive harness self-improvement to vision-and-language navigation, iteratively evolving spatial memory structures, tools, and prompts from trajectories. |
+| [EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection](https://arxiv.org/abs/2611.27797) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.27797) | arXiv<br>2026-11-20 | Revises reusable robotic tool-use skills from execution traces and structured failure reflections without updating foundation model weights. |
+| [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.27689) | arXiv<br>2026-11-20 | Couples an Actor and Reflector through hierarchical episodic and semantic memory to attribute manipulation failures and recursively refine the harness. |
+| [Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](https://arxiv.org/abs/2611.26376) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.26376) | arXiv<br>2026-11-19 | Aligns heterogeneous coordinate frames, action APIs, and task schemas (UniCraft) so RUA experience and evolved skills transfer across robot embodiments. |
 | [World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.12885v1) [![GitHub stars](https://img.shields.io/github/stars/ArcheOne-AI/RoboScript.svg?style=social&label=Star)](https://github.com/ArcheOne-AI/RoboScript) [![Web](../assets/link-web.svg)](https://ArcheOne-AI.github.io/RoboScript) | arXiv<br>2026-11-09 | Rehearses manipulation in simulation and freezes the resulting task memory for deployment on new scenes. |
 | [RoboACE: Adversarial Co-Evolution for Robot Self-Improvement](https://arxiv.org/abs/2611.13034v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.13034v1) | arXiv<br>2026-11-09 | Co-evolves practice curricula and execution harnesses around frozen models using fixed challenge snapshots. |
 | [Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.11509v1) | arXiv<br>2026-11-08 | Refines bounded textual lessons on training episodes, then freezes task and working memories for deployment. |
@@ -786,12 +841,18 @@ Harnesses that inspect failed physical rollouts to autonomously rewrite memory a
 
 <a id="rua--compiled-skills"></a>
 
-### ⚙️ Compiled Skills & Code RUAs · 11
+### ⚙️ Compiled Skills · 17
 
-Coding agents that synthesize, debug, and freeze stateful Python robot skills during development for 10–50 ms runtime execution.
+Coding RUAs synthesizing stateful Python skills, tactile contact memories, 3D skill envelopes, and runtime interrupt tripwires.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2612.01109) | arXiv<br>2026-12-01 | Augments embodied coding agents with a tactile memory store that compresses, indexes, and retrieves contact-rich interaction profiles for code synthesis. |
+| [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.33560) [![GitHub stars](https://img.shields.io/github/stars/lmsdss/Skeptic.svg?style=social&label=Star)](https://github.com/lmsdss/Skeptic) | arXiv<br>2026-11-25 | Grounds failure diagnosis in measured physical action effects and enforces task-completion checks before promoting synthesized code into shared robot skill memory. |
+| [VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.32245) | arXiv<br>2026-11-24 | Profiles each frozen VLA skill's swept 3D workspace as a geometric Skill Envelope and synthesizes code-level pre-checks and seam recovery routines. |
+| [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.31894) [![GitHub stars](https://img.shields.io/github/stars/ZainZh/RESET.svg?style=social&label=Star)](https://github.com/ZainZh/RESET) | arXiv<br>2026-11-24 | Reconstructs a verified simulation twin and read-only scoring criterion from a single real demonstration so coding agents can evolve transferable robot skills. |
+| [Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.27182) | arXiv<br>2026-11-20 | Enables robot agents to synthesize stateful event-monitor 'tripwires' that interrupt running VLA/WAM policies upon human disturbance and trigger replanning. |
+| [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.16872) | arXiv<br>2026-11-12 | Refines reusable frozen real-world manipulation programs during development using on-request demonstrations and on-demand simulation rollouts. |
 | [PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.06768v1) | arXiv<br>2026-11-04 | Turns physical exploration and code refinement into persistent experience and reusable robot programs. |
 | [Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114v1) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.25114v1) [![GitHub stars](https://img.shields.io/github/stars/Orillusion/embodied-skill-rsi.svg?style=social&label=Star)](https://github.com/Orillusion/embodied-skill-rsi) | arXiv<br>2026-10-18 | Authors and repairs robot skills offline, then freezes executable artifacts for deployment and cross-executor reuse. |
 | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v3) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2610.23479v3) [![GitHub stars](https://img.shields.io/github/stars/HexaFuture/HexaShell.svg?style=social&label=Star)](https://github.com/HexaFuture/HexaShell) | arXiv<br>2026-10-16 | Uses coding agents, persistent tools, and execution evidence to build robot programs inside a thin harness. |
@@ -806,12 +867,13 @@ Coding agents that synthesize, debug, and freeze stateful Python robot skills du
 
 <a id="rua--distilled-unified"></a>
 
-### 🚀 Distilled & Unified RUAs · 5
+### 🚀 Distilled & Unified · 6
 
-Distilling multi-turn RUA tool/recovery traces into compact onboard models or unifying executable code, video prediction, and control.
+Distilling multi-turn RUA tool and recovery traces into compact onboard models or unifying executable code, world prediction, and control.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.30997) | arXiv<br>2026-11-23 | Distills multiple specialized tool-using robot planner teachers into a single compact generalist agent via token-level on-policy supervision (Robo-MOPD). |
 | [ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.16890) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.16890) | arXiv<br>2026-11-12 | Co-evolves high-level agent prompts, shared skill interfaces, and low-level VLA weights jointly across physical interaction rounds. |
 | [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](https://arxiv.org/abs/2611.15280) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.15280) | arXiv<br>2026-11-11 | Collects self-guided robot-use agent exploration rollouts, masks failed detours, and distills clean trajectories into a standalone VLA. |
 | [CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents](https://arxiv.org/abs/2611.04512) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.04512) | arXiv<br>2026-11-03 | Distills multi-turn coding-agent tool calls, spatial checks, and error-recovery traces into compact 4B robot-use models. |
@@ -828,7 +890,7 @@ Embodied and agentic memory benchmarks & causal evaluation protocols (excluding 
 
 <a id="benchmarks--manipulation-causal"></a>
 
-### ⚖️ Manipulation & Causal Audits · 26
+### ⚖️ Manipulation & Causal · 26
 
 Non-Markovian tabletop manipulation suites, cross-episode distractor interference, non-monotonic slips, 1-ULP noise floors, and counterfactual history swaps.
 
@@ -863,7 +925,7 @@ Non-Markovian tabletop manipulation suites, cross-episode distractor interferenc
 
 <a id="benchmarks--wam-live"></a>
 
-### ⏱️ WAM & Live-Clock Suites · 7
+### ⏱️ WAM & Live Clocks · 7
 
 Benchmarks evaluating action-coupled WAM dynamics, Mind–Action composition cliffs, multi-subgoal survival, and running-world vs. paused physics.
 
@@ -879,12 +941,13 @@ Benchmarks evaluating action-coupled WAM dynamics, Mind–Action composition cli
 
 <a id="benchmarks--spatial-egocentric"></a>
 
-### 🧭 Spatial Revisits & Streams · 23
+### 🧭 Spatial & Streams · 24
 
-Look-alike room aliasing, cross-episode relocalization without global poses, human-induced layout drift, novel-pose transfer, and validity-window streaming QA.
+Look-alike room aliasing, scene-graph answerability audits, human-induced layout drift, novel-pose transfer, and validity-window streaming QA.
 
 | Paper | Link | Pub. & Date | TL;DR |
 |:---|:---:|:---:|:---|
+| [How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?](https://arxiv.org/abs/2611.34745) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.34745) | arXiv<br>2026-11-25 | Defines an objective 'answerability' metric over multi-room scene-graph pipelines to separate true evidence retention from VLM reading errors and priors. |
 | [Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning](https://arxiv.org/abs/2611.31215) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.31215) | arXiv<br>2026-11-24 | Benchmarks purposeful active spatial exploration of VLMs across 994 questions in 72 real scanned homes against random and oracle routes. |
 | [Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27166) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.27166) | arXiv<br>2026-11-20 | Benchmarks cross-episode vision-and-language navigation over 2,071 episodes (710 sessions) while withholding inter-episode global poses. |
 | [EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams](https://arxiv.org/abs/2611.25849) | [![Paper](../assets/link-paper.svg)](https://arxiv.org/abs/2611.25849) | arXiv<br>2026-11-19 | Compiles 324 hours of week-long egocentric video (8,453 questions) probing instance-level spatial recall and social who-saw-last attribution. |
@@ -911,7 +974,7 @@ Look-alike room aliasing, cross-episode relocalization without global poses, hum
 
 <a id="benchmarks--lifespan-safety"></a>
 
-### 🛡️ Lifespan, Compaction & Safety · 28
+### 🛡️ Lifespan & Safety · 28
 
 Multi-day receipt-grounded household traces, verifier-leakage audits, context compaction rule loss, history cleaning, poisoning, unlearning, and force safety.
 

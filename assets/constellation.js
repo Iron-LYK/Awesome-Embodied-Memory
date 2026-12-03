@@ -6,12 +6,12 @@ if(!data||!$('constellation'))return;
 const papers=data.records,tax=data.taxonomy;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const layouts={
- 'vla':{color:'#8cc5f2',at:[185,118],children:[[92,52],[168,34],[248,56],[72,128],[108,192]],name:['VLA','VLA']},
- 'wam':{color:'#8fd9be',at:[615,118],children:[[552,56],[632,34],[708,52],[728,128],[692,192]],name:['WAM','WAM']},
- 'vlm-foundations':{color:'#c8b5f8',at:[152,305],children:[[74,234],[46,292],[58,358],[134,228],[228,258]],name:['VLM Foundations','VLM 记忆基础']},
- 'agentic-robotics':{color:'#f2cc94',at:[648,305],children:[[572,258],[666,228],[742,272],[746,348]],name:['Agentic Robotics','智能体机器人']},
- 'benchmarks':{color:'#f4aab9',at:[225,488],children:[[108,444],[122,532],[318,452],[326,538]],name:['Benchmarks','具身评测基准']},
- 'rua':{color:'#84dfe3',at:[575,488],children:[[482,452],[474,538],[692,444],[678,532]],name:['Robot-Use Agents','Robot-Use Agents']}
+ 'vla':{color:'#8cc5f2',at:[615,118],children:[[552,56],[632,34],[708,52],[728,128],[692,192]],name:['VLA','VLA']},
+ 'wam':{color:'#8fd9be',at:[648,305],children:[[572,258],[666,228],[742,262],[748,324],[712,374]],name:['WAM','WAM']},
+ 'benchmarks':{color:'#f4aab9',at:[575,488],children:[[482,452],[474,538],[692,444],[678,532]],name:['Benchmarks','具身评测基准']},
+ 'vlm-foundations':{color:'#c8b5f8',at:[185,118],children:[[84,56],[148,34],[216,38],[272,68],[68,126],[104,192]],name:['VLM Foundations','VLM 记忆基础']},
+ 'rua':{color:'#84dfe3',at:[152,305],children:[[68,236],[46,298],[62,362],[232,262]],name:['Robot-Use Agents','Robot-Use Agents']},
+ 'agentic-robotics':{color:'#f2cc94',at:[225,488],children:[[108,444],[122,532],[318,452],[326,538]],name:['Agentic Robotics','智能体机器人']}
 };
 let language='en',domain='',category='',hover='';
 const tr=(k,v={})=>Object.entries(v).reduce((s,[key,val])=>s.replaceAll('{'+key+'}',val),window.MEMORY_I18N[language][k]||k);
