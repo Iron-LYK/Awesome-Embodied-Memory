@@ -5,7 +5,7 @@
 
 [![GitHub Repository](assets/badge-repo.svg)](https://github.com/Iron-LYK/Awesome-Embodied-Memory)&nbsp;&nbsp;[![Interactive Website](assets/badge-atlas.svg)](https://iron-lyk.github.io/Awesome-Embodied-Memory/)
 
-A curated map of memory across **VLA**, **WAM** (action-coupled world-action models), **VLM Foundations**, **Agentic Robotics**, **Robot-Use Agents**, and **Benchmarks**.
+A curated map of memory across **VLA**, **WAM**, **VLM Foundations**, **Agentic Robotics**, **Robot-Use Agents**, and **Benchmarks**.
 
 </div>
 
