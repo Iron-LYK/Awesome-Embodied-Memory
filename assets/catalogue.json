@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "project": {
     "name": "Awesome-Embodied-Memory",
     "tagline_en": "Memory across VLA, WAM, VLM Foundations, Agentic Robotics, Robot-Use Agents, and Benchmarks.",
@@ -17,8 +17,8 @@
     "default_branch": "main"
   },
   "taxonomy": {
-    "schema_version": "3.2",
-    "updated": "2026-12-06",
+    "schema_version": "3.3",
+    "updated": "2026-12-14",
     "basis": "Six-domain embodied memory taxonomy (VLA, WAM, VLM Foundations, Agentic Robotics, Robot-Use Agents, Benchmarks) and six orthogonal design axes. Strictly excludes action-free video world models and open-loop video benchmarks.",
     "groups": [
       {
@@ -60575,6 +60575,3274 @@
         }
       ],
       "method_family": "evaluation"
+    },
+    {
+      "id": "2612.16041",
+      "bibkey": "arxiv2612_16041",
+      "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+      "authors": [
+        "Zhen Yang",
+        "Peizhong Ge",
+        "Muzi Wang",
+        "Yihan Fang",
+        "Ruixiang Wang",
+        "Hengyan Liu",
+        "Yuxin Tian",
+        "Hai Zhang",
+        "Haochen Song",
+        "Yabin Zhang",
+        "Kui Jia"
+      ],
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16041",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "planning",
+        "prediction",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Pairs a pretrained VLM subgoal planner with lightweight adapter-tuned humanoid motor experts, using differentiable world-model previews to revise motor tokens before execution.",
+      "tldr_zh": "提出两层人形自主控制 Harness（BodyHarness），由预训练 VLM 分解子目标并调度轻量适配器运动专家，在精细任务中利用可微世界模型前瞻预演并修正运动 token 后再执行。",
+      "summary_en": "Pairs a pretrained VLM subgoal planner with lightweight adapter-tuned humanoid motor experts, using differentiable world-model previews to revise motor tokens before execution.",
+      "summary_zh": "提出两层人形自主控制 Harness（BodyHarness），由预训练 VLM 分解子目标并调度轻量适配器运动专家，在精细任务中利用可微世界模型前瞻预演并修正运动 token 后再执行。",
+      "analysis_en": "Combines VLM scene grounding with predictive rollout screening to achieve practical whole-body autonomy with minimal training compute.",
+      "analysis_zh": "将 VLM 语义调度与世界模型执行前预演结合，以极低算力开销实现跨构型人形全身任务自主控制。",
+      "bibtex": "@misc{arxiv2612_16041,\n  author = {Zhen Yang and Peizhong Ge and Muzi Wang and Yihan Fang and Ruixiang Wang and Hengyan Liu and Yuxin Tian and Hai Zhang and Haochen Song and Yabin Zhang and Kui Jia},\n  title = {{BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy}},\n  year = {2026},\n  howpublished = {arXiv:2612.16041},\n  url = {https://arxiv.org/abs/2612.16041}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.16041"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.15093",
+      "bibkey": "arxiv2612_15093",
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "authors": [
+        "Bingxuan Li",
+        "Yizhuo Wu",
+        "Siqi Song",
+        "Rui Yang",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15093",
+      "code_url": "https://github.com/robolive-latent2target/RoboLive",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "kv",
+        "spatial",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Reads continuous 3D action targets directly from frozen VLM attention maps after prefill (Latent2Target), decoupling event-driven VLM planning from 20 Hz closed-loop control.",
+      "tldr_zh": "直接从冻结 VLM 预填充后的内部注意力潜空间读取连续动作目标（Latent2Target / RoboLive），通过多速率 Harness 将事件驱动组合规划与 20 Hz 实时闭环控制解耦。",
+      "summary_en": "Reads continuous 3D action targets directly from frozen VLM attention maps after prefill (Latent2Target), decoupling event-driven VLM planning from 20 Hz closed-loop control.",
+      "summary_zh": "直接从冻结 VLM 预填充后的内部注意力潜空间读取连续动作目标（Latent2Target / RoboLive），通过多速率 Harness 将事件驱动组合规划与 20 Hz 实时闭环控制解耦。",
+      "analysis_en": "Eliminates slow token decoding and external perception pipelines, succeeding on live-clock moving-object grasping where code-generating RUAs pause and fail.",
+      "analysis_zh": "免去缓慢的文本坐标解码与外部视觉检测器，在不暂停仿真的实时动态抓取评测中大幅领先传统代码型 RUA。",
+      "bibtex": "@misc{arxiv2612_15093,\n  author = {Bingxuan Li and Yizhuo Wu and Siqi Song and Rui Yang and Tong Zhang and Huan Zhang},\n  title = {{RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding}},\n  year = {2026},\n  howpublished = {arXiv:2612.15093},\n  url = {https://arxiv.org/abs/2612.15093}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.15093"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://robolive-latent2target.github.io"
+        }
+      ],
+      "project_url": "https://robolive-latent2target.github.io",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.14929",
+      "bibkey": "arxiv2612_14929",
+      "title": "SpecRUA: Speculative Robot-Use Agents",
+      "authors": [
+        "Yu-Yang Qian",
+        "Xinghao Xie",
+        "Yuanbo Yang",
+        "Lanxiang Hu",
+        "Shaoxiong Duan",
+        "Hao Zhang",
+        "Peng Zhao"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14929",
+      "code_url": "https://github.com/LAMDA-effML/SpecRUA",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "runtime",
+        "procedural",
+        "planning"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Accelerates multi-turn RUAs with a fast local drafter performing within-stage read-only tool speculation and inter-stage action speculation overlapped with robot motion.",
+      "tldr_zh": "提出面向物理具身智能体的并行投机执行框架（SpecRUA），利用本地轻量草稿模型在推理阶段并行预执行只读感知工具，并在机器人运动期间跨阶段预筹后续工具调用。",
+      "summary_en": "Accelerates multi-turn RUAs with a fast local drafter performing within-stage read-only tool speculation and inter-stage action speculation overlapped with robot motion.",
+      "summary_zh": "提出面向物理具身智能体的并行投机执行框架（SpecRUA），利用本地轻量草稿模型在推理阶段并行预执行只读感知工具，并在机器人运动期间跨阶段预筹后续工具调用。",
+      "analysis_en": "Adapts speculative execution to irreversible physical worlds by strictly gating read-only vs. state-changing tool calls around fresh observations.",
+      "analysis_zh": "针对物理世界动作不可逆的特性区分只读查询与状态变更阶段，在保持成功率的前提下显著降低端到端延迟与大模型输出 Token。",
+      "bibtex": "@misc{arxiv2612_14929,\n  author = {Yu-Yang Qian and Xinghao Xie and Yuanbo Yang and Lanxiang Hu and Shaoxiong Duan and Hao Zhang and Peng Zhao},\n  title = {{SpecRUA: Speculative Robot-Use Agents}},\n  year = {2026},\n  howpublished = {arXiv:2612.14929},\n  url = {https://arxiv.org/abs/2612.14929}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.14929"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://lamda-effml.github.io/blogs/specrua/"
+        }
+      ],
+      "project_url": "https://lamda-effml.github.io/blogs/specrua/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.14377",
+      "bibkey": "arxiv2612_14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "authors": [
+        "Zetian Song",
+        "Yijin Wang",
+        "Qize Yu",
+        "Yue Chen",
+        "Minghua He",
+        "Wenxuan Song",
+        "Hongming Chen",
+        "Yan Qin",
+        "Lianrui Fan",
+        "Haocheng Tang",
+        "Lihui Niu",
+        "Shiyu Huang",
+        "Haoang Li",
+        "Ping Luo",
+        "Jiaqi Zhang",
+        "Siwei Ma",
+        "Wen Gao"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14377",
+      "code_url": "https://github.com/kaname-madoka18/MobileRUA",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "spatial",
+        "procedural",
+        "planning"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Couples head-view single-arm reachability masks, online SLAM TSDF spatial maps, offline language priors, and two-tier goal/motion primitives for household mobile manipulation.",
+      "tldr_zh": "面向家庭移动操作提出通用 RUA 框架（MobileRUA），融合头部视角单臂可达性掩码投影、在线 SLAM TSDF 空间地图记忆、离线语言先验与双层目标/运动原语。",
+      "summary_en": "Couples head-view single-arm reachability masks, online SLAM TSDF spatial maps, offline language priors, and two-tier goal/motion primitives for household mobile manipulation.",
+      "summary_zh": "面向家庭移动操作提出通用 RUA 框架（MobileRUA），融合头部视角单臂可达性掩码投影、在线 SLAM TSDF 空间地图记忆、离线语言先验与双层目标/运动原语。",
+      "analysis_en": "Bridges cross-room spatial memory and constrained bimanual reachability without per-task training, outperforming RoboHarness V2 on BEHAVIOR-1K.",
+      "analysis_zh": "以在线三维 TSDF 地图与可达性视觉提示弥合跨房间搜索与局部双臂操作鸿沟，在 BEHAVIOR-1K 与 RobotAgentBench 上取得显著领先。",
+      "bibtex": "@misc{arxiv2612_14377,\n  author = {Zetian Song and Yijin Wang and Qize Yu and Yue Chen and Minghua He and Wenxuan Song and Hongming Chen and Yan Qin and Lianrui Fan and Haocheng Tang and Lihui Niu and Shiyu Huang and Haoang Li and Ping Luo and Jiaqi Zhang and Siwei Ma and Wen Gao},\n  title = {{MobileRUA: An Agent Framework for Household Mobile Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2612.14377},\n  url = {https://arxiv.org/abs/2612.14377}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.14377"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://kaname-madoka18.github.io/mobilerua-page/"
+        }
+      ],
+      "project_url": "https://kaname-madoka18.github.io/mobilerua-page/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.13810",
+      "bibkey": "arxiv2612_13810",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "authors": [
+        "Weijie Zhou",
+        "Yuyang Zhang",
+        "Zibo Zhang",
+        "Chengwei Zhu",
+        "Yufei Huang",
+        "Zeyu Huang",
+        "Yuchun Guo",
+        "Haitao Lin",
+        "Minghui Wang",
+        "Yubo Dong",
+        "Kaixuan Wang",
+        "Xingyu Zhou",
+        "Mingming Yu",
+        "Lingzhu Xiang",
+        "Ling Chen",
+        "Yajuan Zhu",
+        "Yueyu Long",
+        "Yuchen Si",
+        "Zisheng Lu",
+        "He Zhang",
+        "Zhengyou Zhang"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13810",
+      "code_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "runtime",
+        "prediction",
+        "planning"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Decouples on-demand System 2 cognition from an always-on MoT Perception-Action-Prediction core with out-of-loop goal caching and discrepancy-triggered wake-ups.",
+      "tldr_zh": "提出全时感知具身架构（Hy-Embodied-Apexio-1.0），通过环外目标 Token 缓存将按需唤醒的慢系统认知与常驻运行的混合 Transformer 感知-动作-预测内核解耦。",
+      "summary_en": "Decouples on-demand System 2 cognition from an always-on MoT Perception-Action-Prediction core with out-of-loop goal caching and discrepancy-triggered wake-ups.",
+      "summary_zh": "提出全时感知具身架构（Hy-Embodied-Apexio-1.0），通过环外目标 Token 缓存将按需唤醒的慢系统认知与常驻运行的混合 Transformer 感知-动作-预测内核解耦。",
+      "analysis_en": "Replaces costly periodic VLM polling with prediction-discrepancy escalation, cutting System 2 input tokens by 74% at 7.8–28.1 ms control latency.",
+      "analysis_zh": "用物理预测偏差触发事件驱动唤醒替代高频轮询，在保持 7.8–28.1 ms 超低控制延迟的同时削减 74% 慢系统输入开销。",
+      "bibtex": "@misc{arxiv2612_13810,\n  author = {Weijie Zhou and Yuyang Zhang and Zibo Zhang and Chengwei Zhu and Yufei Huang and Zeyu Huang and Yuchun Guo and Haitao Lin and Minghui Wang and Yubo Dong and Kaixuan Wang and Xingyu Zhou and Mingming Yu and Lingzhu Xiang and Ling Chen and Yajuan Zhu and Yueyu Long and Yuchen Si and Zisheng Lu and He Zhang and Zhengyou Zhang},\n  title = {{Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations}},\n  year = {2026},\n  howpublished = {arXiv:2612.13810},\n  url = {https://arxiv.org/abs/2612.13810}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.13810"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.11103",
+      "bibkey": "arxiv2612_11103",
+      "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+      "authors": [
+        "Dongzhan Zhou",
+        "Xinchi Zhou",
+        "Ming Yang",
+        "Gang Wu",
+        "Wanli Ouyang",
+        "Weinan Zhang"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11103",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "runtime",
+        "kv",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Co-designs a 3D-stacked high-bandwidth DRAM decode accelerator (up to 640K context) with a stateless geometric tool layer that verifies reachability and stabilizes motion.",
+      "tldr_zh": "针对 RUA 单流自回归解码内存带宽瓶颈开展芯片与 Harness 协同设计（RUAcc-3D），将 64 TB/s 3D 堆叠高带宽加速器与无状态几何校验工具层结合，实现 22–56 倍端到端加速。",
+      "summary_en": "Co-designs a 3D-stacked high-bandwidth DRAM decode accelerator (up to 640K context) with a stateless geometric tool layer that verifies reachability and stabilizes motion.",
+      "summary_zh": "针对 RUA 单流自回归解码内存带宽瓶颈开展芯片与 Harness 协同设计（RUAcc-3D），将 64 TB/s 3D 堆叠高带宽加速器与无状态几何校验工具层结合，实现 22–56 倍端到端加速。",
+      "analysis_en": "Addresses the hardware serving wall of long-context RUAs while trimming decode tokens per success by 65% via safe geometric tool offloading.",
+      "analysis_zh": "从底层芯片访存带宽与上层无状态几何安全拦截双端发力，将长达百余分钟的 RUA 单任务耗时压缩至三分钟以内。",
+      "bibtex": "@misc{arxiv2612_11103,\n  author = {Dongzhan Zhou and Xinchi Zhou and Ming Yang and Gang Wu and Wanli Ouyang and Weinan Zhang},\n  title = {{RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design}},\n  year = {2026},\n  howpublished = {arXiv:2612.11103},\n  url = {https://arxiv.org/abs/2612.11103}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.11103"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.10533",
+      "bibkey": "arxiv2612_10533",
+      "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "authors": [
+        "Jaewon Youm",
+        "Jimin Lee",
+        "Jinwoo Shin"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10533",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "tactile",
+        "procedural",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Maps raw tactile images into compact textual and programmatic physical states (ToaSt) so direct-action and Code-as-Policies agents branch directly on contact in live-clock loops.",
+      "tldr_zh": "通过触觉状态解释器将原始触觉图像映射为可供 VLM 阅读且可被代码直接条件分支的紧凑物理状态（ToaSt），赋能直驱与代码策略智能体在实时运行仿真中闭环响应接触变化。",
+      "summary_en": "Maps raw tactile images into compact textual and programmatic physical states (ToaSt) so direct-action and Code-as-Policies agents branch directly on contact in live-clock loops.",
+      "summary_zh": "通过触觉状态解释器将原始触觉图像映射为可供 VLM 阅读且可被代码直接条件分支的紧凑物理状态（ToaSt），赋能直驱与代码策略智能体在实时运行仿真中闭环响应接触变化。",
+      "analysis_en": "Overcomes the inability of generated robot code to evaluate raw tactile images while cutting VLM calls by 2.4–3.0x in reactive contact tasks.",
+      "analysis_zh": "打通触觉传感与程序化逻辑判断之间的接口断层，在持续推进时钟的实时接触任务中将代码智能体成功率推升至 85%–95%。",
+      "bibtex": "@misc{arxiv2612_10533,\n  author = {Jaewon Youm and Jimin Lee and Jinwoo Shin},\n  title = {{ToaSt: Touch as a State for Agentic Robot Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2612.10533},\n  url = {https://arxiv.org/abs/2612.10533}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.10533"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://jaewony-agilab.github.io/ToaSt/"
+        }
+      ],
+      "project_url": "https://jaewony-agilab.github.io/ToaSt/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.06860",
+      "bibkey": "arxiv2612_06860",
+      "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+      "authors": [
+        "Banghai Zhang",
+        "Borui Xu",
+        "Wenyuan Shao",
+        "Xiaoyu Ma",
+        "Hantao Mei",
+        "Lianyu Hu",
+        "Zhanxi Wang",
+        "Yang Liu"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06860",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "spatial",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Formulates open-ended VLM robot control via 6D parameterized motion specifications solved in receding horizon, with residual-triggered VLM specification reconstruction.",
+      "tldr_zh": "提出面向开放式运动控制的参数化运动规范框架（SpecMotion），以六维统一结构表达物理目标与约束并交由滚动时域求解器执行，当残差补偿失效时按需触发 VLM 重构规范。",
+      "summary_en": "Formulates open-ended VLM robot control via 6D parameterized motion specifications solved in receding horizon, with residual-triggered VLM specification reconstruction.",
+      "summary_zh": "提出面向开放式运动控制的参数化运动规范框架（SpecMotion），以六维统一结构表达物理目标与约束并交由滚动时域求解器执行，当残差补偿失效时按需触发 VLM 重构规范。",
+      "analysis_en": "Unifies force, pose, and multi-part constraints under a single receding-horizon solver without locking RUAs into rigid predefined skill APIs.",
+      "analysis_zh": "突破传统 RUA 受限于固定技能库或脆弱坐标脚本的约束，支持执行期动态插入新物理约束与细粒度接触调节。",
+      "bibtex": "@misc{arxiv2612_06860,\n  author = {Banghai Zhang and Borui Xu and Wenyuan Shao and Xiaoyu Ma and Hantao Mei and Lianyu Hu and Zhanxi Wang and Yang Liu},\n  title = {{SpecMotion: Toward Open-Ended Robot Motion Control}},\n  year = {2026},\n  howpublished = {arXiv:2612.06860},\n  url = {https://arxiv.org/abs/2612.06860}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06860"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.06301",
+      "bibkey": "arxiv2612_06301",
+      "title": "Agentic Policies: A Tutorial",
+      "authors": [
+        "Benjamin A. Christie",
+        "Simon Stepputtis",
+        "Dylan P. Losey"
+      ],
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06301",
+      "code_url": "https://github.com/VT-Collab/agentic-tutorial",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "planning",
+        "semantic"
+      ],
+      "role": "survey",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Formalizes agentic robot policies—pairing frozen foundation models with tool, prompt, and runtime harnesses—and walks through grounding, continual learning without retraining, and safety.",
+      "tldr_zh": "系统化讲授智能体机器人策略（Agentic Policies）的核心形式化与工程实现，通过交互式示例拆解工具、提示词与运行时 Harness，并深入剖析物理接地、免重训持续记忆与安全挑战。",
+      "summary_en": "Formalizes agentic robot policies—pairing frozen foundation models with tool, prompt, and runtime harnesses—and walks through grounding, continual learning without retraining, and safety.",
+      "summary_zh": "系统化讲授智能体机器人策略（Agentic Policies）的核心形式化与工程实现，通过交互式示例拆解工具、提示词与运行时 Harness，并深入剖析物理接地、免重训持续记忆与安全挑战。",
+      "analysis_en": "Provides a clear pedagogical entry point to the tool-prompt-runtime design triad behind modern Robot-Use Agents.",
+      "analysis_zh": "为构建零样本闭环 Robot-Use Agent 提供了清晰的工程与理论导览，系统梳理运行时经验积累与安全边界等开放问题。",
+      "bibtex": "@misc{arxiv2612_06301,\n  author = {Benjamin A. Christie and Simon Stepputtis and Dylan P. Losey},\n  title = {{Agentic Policies: A Tutorial}},\n  year = {2026},\n  howpublished = {arXiv:2612.06301},\n  url = {https://arxiv.org/abs/2612.06301}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06301"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://agenticpolicies.org"
+        }
+      ],
+      "project_url": "https://agenticpolicies.org",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2611.35981",
+      "bibkey": "arxiv2611_35981",
+      "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "authors": [
+        "Yuchen Sun",
+        "Haoyu Wang",
+        "Hang Zhang",
+        "Qihang Yan",
+        "Qi Jia",
+        "Guangtao Zhai"
+      ],
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35981",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "planning",
+        "procedural",
+        "kv"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Coordinates interleaved pretrained VLA policies and Code-as-Policy programs within VLM-defined stages, preserving VLA context across within-stage handoffs and resetting at stage transitions.",
+      "tldr_zh": "提出分阶段全局-局部协同执行框架（STAGE），由 VLM 按进度定义阶段与完成判据并在阶段内交错调度 VLA 与代码策略，跨执行器交接保留 VLA 上下文并在阶段切换时洁净重置。",
+      "summary_en": "Coordinates interleaved pretrained VLA policies and Code-as-Policy programs within VLM-defined stages, preserving VLA context across within-stage handoffs and resetting at stage transitions.",
+      "summary_zh": "提出分阶段全局-局部协同执行框架（STAGE），由 VLM 按进度定义阶段与完成判据并在阶段内交错调度 VLA 与代码策略，跨执行器交接保留 VLA 上下文并在阶段切换时洁净重置。",
+      "analysis_en": "Resolves context inconsistency across hybrid VLA–code handoffs without requiring target-task pre-exploration.",
+      "analysis_zh": "通过选择性上下文保留机制打通端到端 VLA 与 Code-as-Policy 在同一子目标内的细粒度接力协作。",
+      "bibtex": "@misc{arxiv2611_35981,\n  author = {Yuchen Sun and Haoyu Wang and Hang Zhang and Qihang Yan and Qi Jia and Guangtao Zhai},\n  title = {{Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2611.35981},\n  url = {https://arxiv.org/abs/2611.35981}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.35981"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2610.14018",
+      "bibkey": "arxiv2610_14018",
+      "title": "RoboHarness: Minimal Coding Harness, General Robot Agents",
+      "authors": [
+        "Bince Qu",
+        "Xiyan Jiang",
+        "Zheng Liu",
+        "Wei Chen",
+        "Bo Zhang"
+      ],
+      "date": "2026-09-29",
+      "url": "https://arxiv.org/abs/2610.14018",
+      "code_url": "https://github.com/BinceQu/RoboHarness",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Proposes a minimalist coding-workspace robot harness paradigm enabling coding agents to generalize across hardware, toolsets, and pooled multi-embodiment training trajectories.",
+      "tldr_zh": "提出极简编码工作区机器人 Harness 范式（RoboHarness），以统一轻量接口支持编码智能体跨硬件构型、场景与工具集泛化，并便于汇集异构轨迹规模化训练。",
+      "summary_en": "Proposes a minimalist coding-workspace robot harness paradigm enabling coding agents to generalize across hardware, toolsets, and pooled multi-embodiment training trajectories.",
+      "summary_zh": "提出极简编码工作区机器人 Harness 范式（RoboHarness），以统一轻量接口支持编码智能体跨硬件构型、场景与工具集泛化，并便于汇集异构轨迹规模化训练。",
+      "analysis_en": "Establishes the 'minimal coding harness' baseline widely referenced across 2026 RUA and harness-scaling studies.",
+      "analysis_zh": "确立了极简编码 Harness 基准范式，使不同机器人平台与工具集的交互轨迹得以统一汇集并随基模共同演化。",
+      "bibtex": "@misc{arxiv2610_14018,\n  author = {Bince Qu and Xiyan Jiang and Zheng Liu and Wei Chen and Bo Zhang},\n  title = {{RoboHarness: Minimal Coding Harness, General Robot Agents}},\n  year = {2026},\n  howpublished = {arXiv:2610.14018},\n  url = {https://arxiv.org/abs/2610.14018}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.14018"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://roboharness-lab.github.io/"
+        }
+      ],
+      "project_url": "https://roboharness-lab.github.io/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2609.38078",
+      "bibkey": "arxiv2609_38078",
+      "title": "MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation",
+      "authors": [
+        "Bingxuan Li",
+        "Siqi Song",
+        "Yizhuo Wu",
+        "Jiarui Yao",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "date": "2026-09-29",
+      "url": "https://arxiv.org/abs/2609.38078",
+      "code_url": "https://github.com/Motor-Mind/MotorMind-Code",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "runtime",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Scaffolds general-purpose VLMs as zero-shot robot manipulators using mid-level deterministic action primitives, asynchronous execution monitoring, and background memory updates.",
+      "tldr_zh": "无需外部视觉接地工具或训练动作专家，以中层确定性动作原语、异步执行监控与后台记忆更新脚手架（MotorMind）直接赋能通用 VLM 零样本操作实体机械臂。",
+      "summary_en": "Scaffolds general-purpose VLMs as zero-shot robot manipulators using mid-level deterministic action primitives, asynchronous execution monitoring, and background memory updates.",
+      "summary_zh": "无需外部视觉接地工具或训练动作专家，以中层确定性动作原语、异步执行监控与后台记忆更新脚手架（MotorMind）直接赋能通用 VLM 零样本操作实体机械臂。",
+      "analysis_en": "Demonstrates that clean mid-level action scaffolding and asynchronous memory upkeep let standalone VLMs handle real-world perturbations.",
+      "analysis_zh": "验证了仅凭合理的中层动作原语与异步后台记忆维护，通用 VLM 即可在不依赖额外专用模型下实现高鲁棒真机零样本操作。",
+      "bibtex": "@misc{arxiv2609_38078,\n  author = {Bingxuan Li and Siqi Song and Yizhuo Wu and Jiarui Yao and Tong Zhang and Huan Zhang},\n  title = {{MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2609.38078},\n  url = {https://arxiv.org/abs/2609.38078}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.38078"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://motor-mind.github.io/"
+        }
+      ],
+      "project_url": "https://motor-mind.github.io/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2609.12541",
+      "bibkey": "arxiv2609_12541",
+      "title": "Agent as Policy for Robotic Manipulation",
+      "authors": [
+        "Mengzhao Jia",
+        "Yang Lin",
+        "Xixin Zhang",
+        "Zhihan Zhang",
+        "Meng Jiang"
+      ],
+      "date": "2026-09-11",
+      "url": "https://arxiv.org/abs/2609.12541",
+      "code_url": "https://github.com/agent-as-policy-2026/agent-as-policy",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--direct-control",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--direct-control"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "episodic",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Places task planning, visual interpretation, code synthesis, and physical revision directly under a general-purpose coding agent that reuses saved procedures across repeated trials.",
+      "tldr_zh": "提出“智能体即策略”（AGP）范式，由通用编码智能体直接解读视觉证据、编写并修订物理控制程序以完成柔性体与动态操作，并通过复用历史保存过程持续缩短后续执行耗时。",
+      "summary_en": "Places task planning, visual interpretation, code synthesis, and physical revision directly under a general-purpose coding agent that reuses saved procedures across repeated trials.",
+      "summary_zh": "提出“智能体即策略”（AGP）范式，由通用编码智能体直接解读视觉证据、编写并修订物理控制程序以完成柔性体与动态操作，并通过复用历史保存过程持续缩短后续执行耗时。",
+      "analysis_en": "Early end-to-end physical validation of coding agents acting directly as closed-loop robot policies with cross-trial procedure reuse.",
+      "analysis_zh": "在折毛巾、定向抛掷与装配等真实物理任务上验证了通用编码智能体直接充当闭环控制策略并复用程序经验的可行性。",
+      "bibtex": "@misc{arxiv2609_12541,\n  author = {Mengzhao Jia and Yang Lin and Xixin Zhang and Zhihan Zhang and Meng Jiang},\n  title = {{Agent as Policy for Robotic Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2609.12541},\n  url = {https://arxiv.org/abs/2609.12541}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.12541"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://agent-as-policy-2026.github.io/"
+        }
+      ],
+      "project_url": "https://agent-as-policy-2026.github.io/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.17072",
+      "bibkey": "arxiv2612_17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Xiao Ma",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
+      ],
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Decouples platform-agnostic distilled task skills from platform-bound environment MCPs (OpenSauce), enabling zero-retraining sim-to-real and real-to-real RUA experience transfer.",
+      "tldr_zh": "提出跨平台机器人技能蒸馏与共享框架（OpenSauce），将平台无关的任务技能与平台绑定的环境 MCP 接口解耦，使局部开发调试经验无需重训权重即可在仿真与异构真机间迁移。",
+      "summary_en": "Decouples platform-agnostic distilled task skills from platform-bound environment MCPs (OpenSauce), enabling zero-retraining sim-to-real and real-to-real RUA experience transfer.",
+      "summary_zh": "提出跨平台机器人技能蒸馏与共享框架（OpenSauce），将平台无关的任务技能与平台绑定的环境 MCP 接口解耦，使局部开发调试经验无需重训权重即可在仿真与异构真机间迁移。",
+      "analysis_en": "Demonstrates explicit distilled skills outperform retrained VLAs/WAMs across embodiment shifts at over 100x lower adaptation cost.",
+      "analysis_zh": "揭示从“迁移模型权重”转向“迁移显式技能记忆”的巨大成本与泛化优势，支持低成本开源模型高效适配强模型提炼的技能。",
+      "bibtex": "@misc{arxiv2612_17072,\n  author = {Peiyan Li and Tianyi Xia and Yunfan Lou and Yutao Wang and Xiyu Zhu and Tianle Jin and Chengdong Xu and Zihan Wang and Zeding Li and Junjian Chi and Qisen Ma and Wenke Xia and Zhi Wang and Wen Ye and Yixiang Chen and Jiabing Yang and Yuan Xu and Yuze Zhu and Yide Guan and Wenxuan Song and Qiwei Li and Jun Guo and Pinxin Liu and Yingdong Hu and Dong An and Keji He and Chenyang Si and Shiyu Huang and Zhibo Pang and Sizhe An and Xiao Ma and Hanwu Liu and Yan Huang and Liang Wang and Tao Kong and Baoqiu Cui and Tieniu Tan},\n  title = {{From My Robot to Yours: Turning Local Experience into Transferable Robot Skills}},\n  year = {2026},\n  howpublished = {arXiv:2612.17072},\n  url = {https://arxiv.org/abs/2612.17072}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.17072"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://robot-opensauce.github.io/"
+        }
+      ],
+      "project_url": "https://robot-opensauce.github.io/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.16642",
+      "bibkey": "arxiv2612_16642",
+      "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+      "authors": [
+        "Meilin Suo",
+        "Jun Xie",
+        "Junliang Zhang",
+        "Huanxu Lin",
+        "Yangguang Sun",
+        "Zechen Bai",
+        "XiaoGuang Ma"
+      ],
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16642",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "procedural",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Realizes real-robot embodied RSI via ICL-based logical constraints for experience reuse paired with Segmentwise Trajectory Tuning physical constraints (ranking #1 on RoboDojo).",
+      "tldr_zh": "基于“约束即策略”原则构建可真机部署的递归自改进框架（LoopROS），结合上下文逻辑约束指导片段选择与经验复用，并以分段轨迹微调物理约束抑制真机误差累积。",
+      "summary_en": "Realizes real-robot embodied RSI via ICL-based logical constraints for experience reuse paired with Segmentwise Trajectory Tuning physical constraints (ranking #1 on RoboDojo).",
+      "summary_zh": "基于“约束即策略”原则构建可真机部署的递归自改进框架（LoopROS），结合上下文逻辑约束指导片段选择与经验复用，并以分段轨迹微调物理约束抑制真机误差累积。",
+      "analysis_en": "Bridges simulation-only embodied RSI and uncalibrated physical robots by constraining trajectory edits segment by segment.",
+      "analysis_zh": "突破现有具身 RSI 多局限于仿真的瓶颈，在 RoboDojo 登顶的同时实现未标定真机上的闭环递归自改进。",
+      "bibtex": "@misc{arxiv2612_16642,\n  author = {Meilin Suo and Jun Xie and Junliang Zhang and Huanxu Lin and Yangguang Sun and Zechen Bai and XiaoGuang Ma},\n  title = {{LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints}},\n  year = {2026},\n  howpublished = {arXiv:2612.16642},\n  url = {https://arxiv.org/abs/2612.16642}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.16642"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.13474",
+      "bibkey": "arxiv2612_13474",
+      "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
+      "authors": [
+        "Hangtian Hu",
+        "Zhekai Wang",
+        "Hongcheng Wang",
+        "Yan Shen",
+        "Shutian Zheng",
+        "Jiafeng Xu",
+        "Xiaoqi Li",
+        "Nuowei Han",
+        "Shui Jie",
+        "Ruihai Wu",
+        "Hao Dong"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13474",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "procedural",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Co-evolves an agentic teacher and a standalone VLA inside a reversible exploration tree that contrasts successful and failed snapshot branches into reusable skills and reversible handbacks.",
+      "tldr_zh": "构建可逆探索树协同演化智能体教师与独立 VLA 学生（CoEvoDAgger），对比同一仿真快照的成败分支提炼可复用技能，并通过局部纠错后可逆交还控制权抑制分布偏移与灾难性遗忘。",
+      "summary_en": "Co-evolves an agentic teacher and a standalone VLA inside a reversible exploration tree that contrasts successful and failed snapshot branches into reusable skills and reversible handbacks.",
+      "summary_zh": "构建可逆探索树协同演化智能体教师与独立 VLA 学生（CoEvoDAgger），对比同一仿真快照的成败分支提炼可复用技能，并通过局部纠错后可逆交还控制权抑制分布偏移与灾难性遗忘。",
+      "analysis_en": "Turns imperfect agentic takeover failures into continual teacher skill upgrades while keeping student interventions minimal and retention-safe.",
+      "analysis_zh": "在单循环内同步解决智能体教师能力固化与全盘接管轨迹偏离学生分布的两大难题，无需在线人工介入。",
+      "bibtex": "@misc{arxiv2612_13474,\n  author = {Hangtian Hu and Zhekai Wang and Hongcheng Wang and Yan Shen and Shutian Zheng and Jiafeng Xu and Xiaoqi Li and Nuowei Han and Shui Jie and Ruihai Wu and Hao Dong},\n  title = {{CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2612.13474},\n  url = {https://arxiv.org/abs/2612.13474}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.13474"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.13193",
+      "bibkey": "arxiv2612_13193",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "authors": [
+        "Yunze Liu",
+        "Jing Wang",
+        "Jin Cao",
+        "Haonan Ge",
+        "Wenkun He",
+        "Zhuoyang Zhang",
+        "Dantong Niu",
+        "Yunong Liu",
+        "Boyi Li",
+        "Zhen Dong",
+        "Yuke Zhu",
+        "Linxi \"Jim\" Fan",
+        "Song Han",
+        "Han Cai"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13193",
+      "code_url": "https://github.com/robota-ai/robota",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "procedural",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Automates unified three-stage RUA harness pre-training, consolidation of tool compositions and recovery into native skills (Robota-Harness), and per-task post-training without weight updates.",
+      "tldr_zh": "提出统一的 RUA Harness 预训练、巩固与后训练三阶段递归自改进范式（Robota-RSI）：跨源任务预训练共享策略与工具库，巩固封装为原生技能，再面向新任务快速后训练且支持跨基模直接复用。",
+      "summary_en": "Automates unified three-stage RUA harness pre-training, consolidation of tool compositions and recovery into native skills (Robota-Harness), and per-task post-training without weight updates.",
+      "summary_zh": "提出统一的 RUA Harness 预训练、巩固与后训练三阶段递归自改进范式（Robota-RSI）：跨源任务预训练共享策略与工具库，巩固封装为原生技能，再面向新任务快速后训练且支持跨基模直接复用。",
+      "analysis_en": "Shows consolidated skill harnesses pre-trained with one frontier model transfer directly unchanged across distinct models and simulators.",
+      "analysis_zh": "系统建立了“跨任务 Harness 预训练→技能封装巩固→目标任务快速后训练”的完整演化生命周期，显著降低单任务成本并实现跨基模迁移。",
+      "bibtex": "@misc{arxiv2612_13193,\n  author = {Yunze Liu and Jing Wang and Jin Cao and Haonan Ge and Wenkun He and Zhuoyang Zhang and Dantong Niu and Yunong Liu and Boyi Li and Zhen Dong and Yuke Zhu and Linxi \"Jim\" Fan and Song Han and Han Cai},\n  title = {{Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents}},\n  year = {2026},\n  howpublished = {arXiv:2612.13193},\n  url = {https://arxiv.org/abs/2612.13193}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.13193"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://robota-ai.github.io/robota-rsi/"
+        }
+      ],
+      "project_url": "https://robota-ai.github.io/robota-rsi/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.12448",
+      "bibkey": "arxiv2612_12448",
+      "title": "Kinex: One Self-Improving Agent for Every Robot",
+      "authors": [
+        "Chenxiao Gao",
+        "Rushi Qiang",
+        "Haitong Ma",
+        "Yizhou Zhao",
+        "Huijie Tang",
+        "Yuyang Zhang",
+        "Lening Li",
+        "Na Li",
+        "Bo Dai"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12448",
+      "code_url": "https://github.com/stacx-lab/kinex",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Structures cross-robot control into ROS 2 Device, unified-clock asyncio Execution, and progressive-disclosure Skill layers, supporting both LLM-free Code-as-Policy and transferable Code-as-Skill.",
+      "tldr_zh": "构建面向任意机器人构型的通用三层自进化 Harness（Kinex：ROS 2 设备层、统一世界时钟异步执行层、渐进披露技能层），同时支持零大模型调用的 Code-as-Policy 与跨任务/跨模型迁移的 Code-as-Skill。",
+      "summary_en": "Structures cross-robot control into ROS 2 Device, unified-clock asyncio Execution, and progressive-disclosure Skill layers, supporting both LLM-free Code-as-Policy and transferable Code-as-Skill.",
+      "summary_zh": "构建面向任意机器人构型的通用三层自进化 Harness（Kinex：ROS 2 设备层、统一世界时钟异步执行层、渐进披露技能层），同时支持零大模型调用的 Code-as-Policy 与跨任务/跨模型迁移的 Code-as-Skill。",
+      "analysis_en": "Unifies sim-to-real timing via a persistent asyncio world clock while doubling RoboCasa zero-shot success through distilled Code-as-Skill libraries.",
+      "analysis_zh": "通过统一时钟异步运行时消除仿真与真机时序错配，并打通端侧免推理代码编译与跨基模可复用技能库两条自进化路径。",
+      "bibtex": "@misc{arxiv2612_12448,\n  author = {Chenxiao Gao and Rushi Qiang and Haitong Ma and Yizhou Zhao and Huijie Tang and Yuyang Zhang and Lening Li and Na Li and Bo Dai},\n  title = {{Kinex: One Self-Improving Agent for Every Robot}},\n  year = {2026},\n  howpublished = {arXiv:2612.12448},\n  url = {https://arxiv.org/abs/2612.12448}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.12448"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://stacx-lab.github.io/kinex/"
+        }
+      ],
+      "project_url": "https://stacx-lab.github.io/kinex/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.11024",
+      "bibkey": "arxiv2612_11024",
+      "title": "R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+      "authors": [
+        "Honglin Zhang",
+        "Xvyuan Liu",
+        "Zhaolu Wang",
+        "Wentao Jiang",
+        "Zhiheng Zheng",
+        "Yuwei Du",
+        "Chunjia Zhu",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Shengyuan Wang",
+        "Xiaoqian Qi",
+        "Xin Jin",
+        "Zhaokun Yue",
+        "Haisheng Su",
+        "Wei Wu",
+        "Fengli Xu",
+        "Chen Gao",
+        "Yong Li"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11024",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "procedural",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Uses a Recursion Agent to audit completed episode records and revise shared manipulation instructions, Python tools, and execution settings across tasks while keeping model weights frozen.",
+      "tldr_zh": "提出通用具身递归自改进框架（R²SI），在不修改推理与策略模型权重的前提下，由递归智能体审查历史回合记录并迭代修订跨任务共享的操纵指引、Python 工具与执行参数。",
+      "summary_en": "Uses a Recursion Agent to audit completed episode records and revise shared manipulation instructions, Python tools, and execution settings across tasks while keeping model weights frozen.",
+      "summary_zh": "提出通用具身递归自改进框架（R²SI），在不修改推理与策略模型权重的前提下，由递归智能体审查历史回合记录并迭代修订跨任务共享的操纵指引、Python 工具与执行参数。",
+      "analysis_en": "Demonstrates shared harness instructions and diagnostic tools transfer cleanly to held-out tasks and different robot arms.",
+      "analysis_zh": "通过成对消融清晰区分共享操纵指南对随机化开放场景的作用以及检索示范对高精度长程任务的贡献。",
+      "bibtex": "@misc{arxiv2612_11024,\n  author = {Honglin Zhang and Xvyuan Liu and Zhaolu Wang and Wentao Jiang and Zhiheng Zheng and Yuwei Du and Chunjia Zhu and Zinuo Zhang and Changxi Wen and Shengyuan Wang and Xiaoqian Qi and Xin Jin and Zhaokun Yue and Haisheng Su and Wei Wu and Fengli Xu and Chen Gao and Yong Li},\n  title = {{R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents}},\n  year = {2026},\n  howpublished = {arXiv:2612.11024},\n  url = {https://arxiv.org/abs/2612.11024}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.11024"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.08766",
+      "bibkey": "arxiv2612_08766",
+      "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "authors": [
+        "Dong Won Lee",
+        "Hae Won Park",
+        "Chaitanya Ahuja",
+        "Yoon Kim",
+        "Paul Pu Liang",
+        "Jon Ferguson",
+        "Louis-Philippe Morency",
+        "Cynthia Breazeal"
+      ],
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08766",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "episodic",
+        "semantic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Records multimodal human-robot interactions and uses counterfactual experience replay with video compositing and a VLM judge to continually evolve a social robot's harness.",
+      "tldr_zh": "将真实多模态人机社交交互记录作为持续监督信号（Social Harness），通过视频合成反事实经验回放与 VLM 评判在相同感官输入下对比验证 Harness 改进方案。",
+      "summary_en": "Records multimodal human-robot interactions and uses counterfactual experience replay with video compositing and a VLM judge to continually evolve a social robot's harness.",
+      "summary_zh": "将真实多模态人机社交交互记录作为持续监督信号（Social Harness），通过视频合成反事实经验回放与 VLM 评判在相同感官输入下对比验证 Harness 改进方案。",
+      "analysis_en": "Demonstrates multi-day real-world harness self-improvement with 40 validated modifications across returning human participants.",
+      "analysis_zh": "利用反事实体验回放解决真实人机社交场景难以重复复现的验证难题，在五日跨会话真实用户研究中持续提升社交智能表现。",
+      "bibtex": "@misc{arxiv2612_08766,\n  author = {Dong Won Lee and Hae Won Park and Chaitanya Ahuja and Yoon Kim and Paul Pu Liang and Jon Ferguson and Louis-Philippe Morency and Cynthia Breazeal},\n  title = {{Social Harness: Continual Self-Improvement for Robot Social Intelligence}},\n  year = {2026},\n  howpublished = {arXiv:2612.08766},\n  url = {https://arxiv.org/abs/2612.08766}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.08766"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.06958",
+      "bibkey": "arxiv2612_06958",
+      "title": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+      "authors": [
+        "JianHeng Song",
+        "Mingjie Pan",
+        "Yue Zhou",
+        "Sukai Wang",
+        "Runkun Ju",
+        "Xiaowei Cai",
+        "Shijie Wu",
+        "Shaowei Li",
+        "Long Zhang",
+        "Youlun Peng",
+        "Wangzheng Wang",
+        "JiangHan",
+        "Yifei Wei",
+        "Xiaoya Lu",
+        "Sen Chen",
+        "Zonghua Chen",
+        "Xindong He",
+        "Maoqing Yao",
+        "Guanghui Ren"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06958",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "semantic",
+        "reflection",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Introduces an Embodied Execution Protocol (EEP) coordinating retained task state, asynchronous reflection memory, object-reference guidance, and evidence-validated skill updates across multi-robot work.",
+      "tldr_zh": "提出面向持久化多机器人协作的具身持续 Harness（Genie Master-Harness），通过双向具身执行协议（EEP）衔接跨任务状态保持、异步反思记忆沉淀、物体指代引导与回放验证修订。",
+      "summary_en": "Introduces an Embodied Execution Protocol (EEP) coordinating retained task state, asynchronous reflection memory, object-reference guidance, and evidence-validated skill updates across multi-robot work.",
+      "summary_zh": "提出面向持久化多机器人协作的具身持续 Harness（Genie Master-Harness），通过双向具身执行协议（EEP）衔接跨任务状态保持、异步反思记忆沉淀、物体指代引导与回放验证修订。",
+      "analysis_en": "Co-designs agent guidance interfaces with policy inputs so retained task context and asynchronous memory drive persistent real-world workflows.",
+      "analysis_zh": "协同设计智能体引导接口与策略输入表征，在千级 SKU 未见物品检索与真机多任务持久化作业上实现大幅跃升。",
+      "bibtex": "@misc{arxiv2612_06958,\n  author = {JianHeng Song and Mingjie Pan and Yue Zhou and Sukai Wang and Runkun Ju and Xiaowei Cai and Shijie Wu and Shaowei Li and Long Zhang and Youlun Peng and Wangzheng Wang and JiangHan and Yifei Wei and Xiaoya Lu and Sen Chen and Zonghua Chen and Xindong He and Maoqing Yao and Guanghui Ren},\n  title = {{Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work}},\n  year = {2026},\n  howpublished = {arXiv:2612.06958},\n  url = {https://arxiv.org/abs/2612.06958}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06958"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.06775",
+      "bibkey": "arxiv2612_06775",
+      "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "authors": [
+        "Zhaoqing He",
+        "Hang Li",
+        "Xian Pu",
+        "Li Wang"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06775",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "evaluation",
+        "procedural"
+      ],
+      "role": "survey",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Critically surveys empirical embodied RSI across policies, skill libraries, curricula, training code, and hardware, outlining paired controls for inherited procedures, resets, and regressions.",
+      "tldr_zh": "系统综述并实证审视具身智能体递归自改进研究，将各项增益逐一溯源至被修改载体、反馈环境与对照基线，并提出兼顾时间成本、人工重置与旧任务回归的配对验证设计。",
+      "summary_en": "Critically surveys empirical embodied RSI across policies, skill libraries, curricula, training code, and hardware, outlining paired controls for inherited procedures, resets, and regressions.",
+      "summary_zh": "系统综述并实证审视具身智能体递归自改进研究，将各项增益逐一溯源至被修改载体、反馈环境与对照基线，并提出兼顾时间成本、人工重置与旧任务回归的配对验证设计。",
+      "analysis_en": "Separates fixed-procedure learning gains from true second-order improvement of the robot's learning procedure itself.",
+      "analysis_zh": "厘清“在固定教学流程下提升任务能力”与“真正改进学习/演化流程本身”的界限，为具身 RSI 确立严谨的实证评估标准。",
+      "bibtex": "@misc{arxiv2612_06775,\n  author = {Zhaoqing He and Hang Li and Xian Pu and Li Wang},\n  title = {{Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show}},\n  year = {2026},\n  howpublished = {arXiv:2612.06775},\n  url = {https://arxiv.org/abs/2612.06775}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06775"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.06147",
+      "bibkey": "arxiv2612_06147",
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "authors": [
+        "Bofang Jia",
+        "Runxu He",
+        "Xinyang Song",
+        "Fengyin Ke",
+        "Jingbo Gao",
+        "Qi Zhang",
+        "Wei Xiao",
+        "Zhenyu Wu",
+        "Haichao Liu",
+        "Haoqian Wang",
+        "Shizhe Zhang",
+        "Jingsong Liang",
+        "Yingqi Zheng",
+        "Peizhi Tang",
+        "Minghui Lin",
+        "Yuquan Xue",
+        "Xiaofeng Wang",
+        "Zheng Zhu",
+        "Wanhua Li",
+        "Ziwei Wang"
+      ],
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06147",
+      "code_url": "https://github.com/BofangJia/LoopEngine",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "episodic",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Improves deployed generalist robot policies recursively from mixed success/failure rollouts using only binary task outcomes via group comparisons spanning current and prior rounds.",
+      "tldr_zh": "面向部署期混合成败轨迹提出仅依赖二元任务结果的递归后训练框架（LoopEngine），将当前与上一轮组内回放对比构造稳健负反馈信号，避免孤立噪声价值模型估计并持续迭代升级。",
+      "summary_en": "Improves deployed generalist robot policies recursively from mixed success/failure rollouts using only binary task outcomes via group comparisons spanning current and prior rounds.",
+      "summary_zh": "面向部署期混合成败轨迹提出仅依赖二元任务结果的递归后训练框架（LoopEngine），将当前与上一轮组内回放对比构造稳健负反馈信号，避免孤立噪声价值模型估计并持续迭代升级。",
+      "analysis_en": "Stabilizes deployment-time RSI flywheels even when all rollouts in a single batch share identical binary outcomes.",
+      "analysis_zh": "引入跨轮历史组对照解决单轮全成或全败导致梯度消失的问题，实现低监督成本的部署期策略自改进闭环。",
+      "bibtex": "@misc{arxiv2612_06147,\n  author = {Bofang Jia and Runxu He and Xinyang Song and Fengyin Ke and Jingbo Gao and Qi Zhang and Wei Xiao and Zhenyu Wu and Haichao Liu and Haoqian Wang and Shizhe Zhang and Jingsong Liang and Yingqi Zheng and Peizhi Tang and Minghui Lin and Yuquan Xue and Xiaofeng Wang and Zheng Zhu and Wanhua Li and Ziwei Wang},\n  title = {{LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts}},\n  year = {2026},\n  howpublished = {arXiv:2612.06147},\n  url = {https://arxiv.org/abs/2612.06147}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06147"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://bofangjia.github.io/LoopEngine/"
+        }
+      ],
+      "project_url": "https://bofangjia.github.io/LoopEngine/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.05579",
+      "bibkey": "arxiv2612_05579",
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "authors": [
+        "Wenxuan Yuan",
+        "Haoyu Wang",
+        "Yiming Yang",
+        "Xiaohang Tang",
+        "Zhuo Sun",
+        "Xiaoyuan Cheng"
+      ],
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05579",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "prediction",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Spends test-time agent compute inside an agentic simulator harness with a shared rubric to search local corrections to policy failures and distill them into fast standalone policies.",
+      "tldr_zh": "提出面向机器人学习的智能体测试期策略优化范式（Agentic Hill Climbing），在开发/测试期经由智能体构建仿真与评估量规搜索策略失败的局部修正并反哺至实时端侧策略。",
+      "summary_en": "Spends test-time agent compute inside an agentic simulator harness with a shared rubric to search local corrections to policy failures and distill them into fast standalone policies.",
+      "summary_zh": "提出面向机器人学习的智能体测试期策略优化范式（Agentic Hill Climbing），在开发/测试期经由智能体构建仿真与评估量规搜索策略失败的局部修正并反哺至实时端侧策略。",
+      "analysis_en": "Decouples heavy agentic search compute needed to discover repairs from zero-overhead real-time execution at deployment.",
+      "analysis_zh": "将智能体推理搜索算力前移至经验-想象-学习纠错循环，使部署期机器人既享受外部推理红利又保持无干预实时控制。",
+      "bibtex": "@misc{arxiv2612_05579,\n  author = {Wenxuan Yuan and Haoyu Wang and Yiming Yang and Xiaohang Tang and Zhuo Sun and Xiaoyuan Cheng},\n  title = {{Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning}},\n  year = {2026},\n  howpublished = {arXiv:2612.05579},\n  url = {https://arxiv.org/abs/2612.05579}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.05579"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://agentic-ttpo.github.io/"
+        }
+      ],
+      "project_url": "https://agentic-ttpo.github.io/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.05284",
+      "bibkey": "arxiv2612_05284",
+      "title": "Robots Should Not Start Over",
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Shaohan Yu",
+        "Yong Wang",
+        "Ken Li",
+        "Jiazhe Wei",
+        "Wende Tan",
+        "Yujun Shen",
+        "Yukang Cao",
+        "Chenyang Si"
+      ],
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05284",
+      "code_url": "https://github.com/robbyant-research/Agentic-SnowBall",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "episodic",
+        "reflection",
+        "semantic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Pairs a frozen VLM with a memory agent that distills past robot rollouts into applicability-grounded conditional cases and recursively refines experience from execution feedback (SnowBall).",
+      "tldr_zh": "提出雪球式具身经验积累框架（SnowBall），由专职记忆智能体将历史成败轨迹提炼为附带适用条件与证据的条件化案例库供冻结 VLM 按需度量适配，并依据新执行反馈递归修订经验。",
+      "summary_en": "Pairs a frozen VLM with a memory agent that distills past robot rollouts into applicability-grounded conditional cases and recursively refines experience from execution feedback (SnowBall).",
+      "summary_zh": "提出雪球式具身经验积累框架（SnowBall），由专职记忆智能体将历史成败轨迹提炼为附带适用条件与证据的条件化案例库供冻结 VLM 按需度量适配，并依据新执行反馈递归修订经验。",
+      "analysis_en": "Shows structured conditional case memory transfers across tasks and embodiments while cutting control decisions in repeated real trials.",
+      "analysis_zh": "拒绝“每个新任务从零开始”，通过适用条件门控的经验库与执行反馈递归闭环在跨任务、跨构型场景下持续降低决策步数。",
+      "bibtex": "@misc{arxiv2612_05284,\n  author = {Zeyu Lou and Yanhong Zeng and Shaohan Yu and Yong Wang and Ken Li and Jiazhe Wei and Wende Tan and Yujun Shen and Yukang Cao and Chenyang Si},\n  title = {{Robots Should Not Start Over}},\n  year = {2026},\n  howpublished = {arXiv:2612.05284},\n  url = {https://arxiv.org/abs/2612.05284}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.05284"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://robbyant-research.github.io/Agentic-SnowBall/"
+        }
+      ],
+      "project_url": "https://robbyant-research.github.io/Agentic-SnowBall/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2611.39809",
+      "bibkey": "arxiv2611_39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "authors": [
+        "Chang Dong",
+        "Jiatong Xia",
+        "Wenxuan Song",
+        "Lishan Yang",
+        "Jiajun Liu",
+        "King Hang Wong",
+        "Fuhao Li",
+        "Yikai Qin",
+        "Wenze Wang",
+        "Mingjian Liang",
+        "Junlin Hao",
+        "Yue Chen",
+        "Yutao Ouyang",
+        "Wenbo Zhang",
+        "Huazhe Xu",
+        "Chao Yu",
+        "Hao Dong",
+        "Flood Sung",
+        "Xionghui Chen",
+        "Haoang Li",
+        "Shiyu Huang",
+        "Feras Dayoub",
+        "Minh Hoai",
+        "Lingqiao Liu",
+        "Mengdi Xu"
+      ],
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39809",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "evaluation",
+        "planning"
+      ],
+      "role": "survey",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Frames a progressive Embodied Virtual-to-Real Agents (EVA) pathway mapping how recursive self-improvement transitions from virtual environments into real-world robotics.",
+      "tldr_zh": "提出具身虚实跃迁智能体（EVA）概念框架与综述，系统梳理语言模型、虚拟智能体与物理机器人如何经由环境渐进逼真与递归自改进打通从数字世界到实体世界的演进路径。",
+      "summary_en": "Frames a progressive Embodied Virtual-to-Real Agents (EVA) pathway mapping how recursive self-improvement transitions from virtual environments into real-world robotics.",
+      "summary_zh": "提出具身虚实跃迁智能体（EVA）概念框架与综述，系统梳理语言模型、虚拟智能体与物理机器人如何经由环境渐进逼真与递归自改进打通从数字世界到实体世界的演进路径。",
+      "analysis_en": "Synthesizes technical building blocks and open gaps required to sustain continual RSI across sim-to-real complexity ramps.",
+      "analysis_zh": "串联虚拟智能体与具身机器人两大谱系，剖析跨虚实复杂度爬坡过程中维持稳定持续自改进的核心技术缺口。",
+      "bibtex": "@misc{arxiv2611_39809,\n  author = {Chang Dong and Jiatong Xia and Wenxuan Song and Lishan Yang and Jiajun Liu and King Hang Wong and Fuhao Li and Yikai Qin and Wenze Wang and Mingjian Liang and Junlin Hao and Yue Chen and Yutao Ouyang and Wenbo Zhang and Huazhe Xu and Chao Yu and Hao Dong and Flood Sung and Xionghui Chen and Haoang Li and Shiyu Huang and Feras Dayoub and Minh Hoai and Lingqiao Liu and Mengdi Xu},\n  title = {{Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds}},\n  year = {2026},\n  howpublished = {arXiv:2611.39809},\n  url = {https://arxiv.org/abs/2611.39809}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.39809"
+        },
+        {
+          "title": "Official project page",
+          "url": "http://roboprobe.org/blog/self-improving-embodied-agents/"
+        }
+      ],
+      "project_url": "http://roboprobe.org/blog/self-improving-embodied-agents/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2610.31841",
+      "bibkey": "arxiv2610_31841",
+      "title": "FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation",
+      "authors": [
+        "Xiao Tan",
+        "Yixuan Wang",
+        "Zhexi Wang",
+        "Wenzhen Yuan"
+      ],
+      "date": "2026-10-22",
+      "url": "https://arxiv.org/abs/2610.31841",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "tactile",
+        "procedural",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Inspects visual outcomes alongside wrist force/torque logs between trials so a coding agent iteratively diagnoses failures and refines force-responsive Python manipulation programs.",
+      "tldr_zh": "提出力感知编码智能体（FORCA），融合视觉观测与腕部六维力/力矩日志编写接触探测与力反馈 Python 控制程序，并在回合间联合力曲线与视觉结果诊断失败、迭代修订控制逻辑。",
+      "summary_en": "Inspects visual outcomes alongside wrist force/torque logs between trials so a coding agent iteratively diagnoses failures and refines force-responsive Python manipulation programs.",
+      "summary_zh": "提出力感知编码智能体（FORCA），融合视觉观测与腕部六维力/力矩日志编写接触探测与力反馈 Python 控制程序，并在回合间联合力曲线与视觉结果诊断失败、迭代修订控制逻辑。",
+      "analysis_en": "Brings zero-demo coding-agent iteration directly to real-world contact-rich wiping, peeling, and surface-adaptation tasks.",
+      "analysis_zh": "无需示教与仿真器，仅凭力/力矩执行日志反思即可在真实接触密集型任务中自主演进鲁棒力控代码。",
+      "bibtex": "@misc{arxiv2610_31841,\n  author = {Xiao Tan and Yixuan Wang and Zhexi Wang and Wenzhen Yuan},\n  title = {{FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2610.31841},\n  url = {https://arxiv.org/abs/2610.31841}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.31841"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://tanoom.github.io/forca/"
+        }
+      ],
+      "project_url": "https://tanoom.github.io/forca/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2610.10498",
+      "bibkey": "arxiv2610_10498",
+      "title": "EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution",
+      "authors": [
+        "Python Song",
+        "Zhixuan Liang",
+        "Kelsey Fu",
+        "Mengdi Wang",
+        "Junfeng Yang",
+        "Shilong Liu"
+      ],
+      "date": "2026-10-07",
+      "url": "https://arxiv.org/abs/2610.10498",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "semantic",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Maintains competing code and skill hypotheses in a Hypothesis Graph, selecting physical experiments via Value of Information and updating reward-grounded hierarchical memory.",
+      "tldr_zh": "采用快慢双系统自进化架构（EmbodiedRSI）：在假设图中维护竞争性代码与技能假设，按信息价值主动选择物理验证实验驱动代码-技能协同演化，并在慢系统构建奖励锚定分层记忆。",
+      "summary_en": "Maintains competing code and skill hypotheses in a Hypothesis Graph, selecting physical experiments via Value of Information and updating reward-grounded hierarchical memory.",
+      "summary_zh": "采用快慢双系统自进化架构（EmbodiedRSI）：在假设图中维护竞争性代码与技能假设，按信息价值主动选择物理验证实验驱动代码-技能协同演化，并在慢系统构建奖励锚定分层记忆。",
+      "analysis_en": "Dramatically improves trial efficiency of physical RSI by replacing blind exploration with Value-of-Information hypothesis testing.",
+      "analysis_zh": "以信息价值驱动的主动假设检验与奖励锚定记忆筛选替代盲目试错，在 RoboCasa365 未见组合任务与真机零样本迁移中取得大幅领先。",
+      "bibtex": "@misc{arxiv2610_10498,\n  author = {Python Song and Zhixuan Liang and Kelsey Fu and Mengdi Wang and Junfeng Yang and Shilong Liu},\n  title = {{EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution}},\n  year = {2026},\n  howpublished = {arXiv:2610.10498},\n  url = {https://arxiv.org/abs/2610.10498}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.10498"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://geeksongs.github.io/agentic_robotics/"
+        }
+      ],
+      "project_url": "https://geeksongs.github.io/agentic_robotics/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2610.09228",
+      "bibkey": "arxiv2610_09228",
+      "title": "Co-Evolving Robot Orchestrators and Policies through Deployment",
+      "authors": [
+        "Xilun Zhang",
+        "Maggie Wang",
+        "Erik Bauer",
+        "Hong-Xing Yu",
+        "Huang Huang",
+        "Jiajun Wu",
+        "Marco Pavone"
+      ],
+      "date": "2026-10-06",
+      "url": "https://arxiv.org/abs/2610.09228",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "planning",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Co-evolves a VLM orchestrator and VLA policy during deployment by curating demonstrations from recurring failures and adopting policy updates only after verified skill improvement.",
+      "tldr_zh": "提出部署期编排器与策略协同进化飞轮（Robo-COP），针对冻结 VLA 的反复失败从自身执行中筛选技能示范微调策略，并仅在验证目标技能确实提升后才接纳新版本同步演进。",
+      "summary_en": "Co-evolves a VLM orchestrator and VLA policy during deployment by curating demonstrations from recurring failures and adopting policy updates only after verified skill improvement.",
+      "summary_zh": "提出部署期编排器与策略协同进化飞轮（Robo-COP），针对冻结 VLA 的反复失败从自身执行中筛选技能示范微调策略，并仅在验证目标技能确实提升后才接纳新版本同步演进。",
+      "analysis_en": "Prevents orchestrator–policy decoupling and blind fine-tuning regressions through verification-gated deployment updates.",
+      "analysis_zh": "打破固定编排器受限于冻结策略能力上限以及盲目微调引发协同失配的困境，形成“边用边学、核验晋级”的部署闭环。",
+      "bibtex": "@misc{arxiv2610_09228,\n  author = {Xilun Zhang and Maggie Wang and Erik Bauer and Hong-Xing Yu and Huang Huang and Jiajun Wu and Marco Pavone},\n  title = {{Co-Evolving Robot Orchestrators and Policies through Deployment}},\n  year = {2026},\n  howpublished = {arXiv:2610.09228},\n  url = {https://arxiv.org/abs/2610.09228}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.09228"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://robo-cop.pages.dev/"
+        }
+      ],
+      "project_url": "https://robo-cop.pages.dev/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2609.39018",
+      "bibkey": "arxiv2609_39018",
+      "title": "Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools",
+      "authors": [
+        "Shijia Ge",
+        "Alex Zhou",
+        "Jianshu Zeng",
+        "Yexing Wan",
+        "Di Wu",
+        "Zelin Zheng",
+        "Yazhe Wang",
+        "Zhiqi Jia",
+        "Xuan Shangguan",
+        "Jay Zhu",
+        "Yijun Liu",
+        "Lingyu He",
+        "Sihang Wu",
+        "Xiao He",
+        "Hongcheng Gao"
+      ],
+      "date": "2026-09-30",
+      "url": "https://arxiv.org/abs/2609.39018",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection",
+        "planning"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Splits labor between a programming agent that builds and evolves persistent multi-phase robot tools and an execution agent that selects and parameterizes them after each step (URAI).",
+      "tldr_zh": "构建通用机器人-智能体接口（URAI），分工由编程智能体根据执行反馈持续编写并演化持久化多阶段工具，而执行智能体在每步依据当前观测择优传参，保留工具间的模型级闭环决策。",
+      "summary_en": "Splits labor between a programming agent that builds and evolves persistent multi-phase robot tools and an execution agent that selects and parameterizes them after each step (URAI).",
+      "summary_zh": "构建通用机器人-智能体接口（URAI），分工由编程智能体根据执行反馈持续编写并演化持久化多阶段工具，而执行智能体在每步依据当前观测择优传参，保留工具间的模型级闭环决策。",
+      "analysis_en": "Outperforms both low-level fingertip stepping and static pre-written whole-task scripts by combining persistent evolved tools with step-level visual decisions.",
+      "analysis_zh": "兼取程序化工具的稳定高效与大模型步级视觉闭环决策优势，实现跨回合免重训的工具资产持续沉淀与人机共用。",
+      "bibtex": "@misc{arxiv2609_39018,\n  author = {Shijia Ge and Alex Zhou and Jianshu Zeng and Yexing Wan and Di Wu and Zelin Zheng and Yazhe Wang and Zhiqi Jia and Xuan Shangguan and Jay Zhu and Yijun Liu and Lingyu He and Sihang Wu and Xiao He and Hongcheng Gao},\n  title = {{Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools}},\n  year = {2026},\n  howpublished = {arXiv:2609.39018},\n  url = {https://arxiv.org/abs/2609.39018}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.39018"
+        }
+      ],
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2609.28530",
+      "bibkey": "arxiv2609_28530",
+      "title": "Know Your Body: A Harness for Direct and Self-Improving Robot Control with VLMs",
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Yong Wang",
+        "Chenyang Si"
+      ],
+      "date": "2026-09-22",
+      "url": "https://arxiv.org/abs/2609.28530",
+      "code_url": "https://github.com/Loule0-0/KnowBody",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--evolving-harness",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--evolving-harness"
+      ],
+      "mechanism_tags": [
+        "semantic",
+        "reflection",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Maintains an explicit, queryable, and revisable robot body-relation model initialized from one off-task trajectory, rechecking dependent stored knowledge whenever body estimates update.",
+      "tldr_zh": "构建面向冻结 VLM 的本体认知自进化 Harness（KnowBody），从单条离任务轨迹初始化可查询、可修订的身体运动-效应模型，并在新证据更新本体估计时自动复核依赖旧认知的历史知识。",
+      "summary_en": "Maintains an explicit, queryable, and revisable robot body-relation model initialized from one off-task trajectory, rechecking dependent stored knowledge whenever body estimates update.",
+      "summary_zh": "构建面向冻结 VLM 的本体认知自进化 Harness（KnowBody），从单条离任务轨迹初始化可查询、可修订的身体运动-效应模型，并在新证据更新本体估计时自动复核依赖旧认知的历史知识。",
+      "analysis_en": "Introduces dependency-tracked belief rechecking specifically for embodiment dynamics and kinematic self-modeling.",
+      "analysis_zh": "将可撤回依赖复核引入机器人本体动力学建模，使持续积累的运动先验在历次成功尝试中显著压缩规划轮次。",
+      "bibtex": "@misc{arxiv2609_28530,\n  author = {Zeyu Lou and Yanhong Zeng and Yong Wang and Chenyang Si},\n  title = {{Know Your Body: A Harness for Direct and Self-Improving Robot Control with VLMs}},\n  year = {2026},\n  howpublished = {arXiv:2609.28530},\n  url = {https://arxiv.org/abs/2609.28530}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.28530"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://loule0-0.github.io/KnowBody/"
+        }
+      ],
+      "project_url": "https://loule0-0.github.io/KnowBody/",
+      "method_family": "reflection-adaptation"
+    },
+    {
+      "id": "2612.14378",
+      "bibkey": "arxiv2612_14378",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "authors": [
+        "Jingliang Li",
+        "Daoyuan Zhu",
+        "Jindou Jia",
+        "Jiahua Dong",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Yuman Gao",
+        "Jianfei Yang"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14378",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "tactile",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Segments 300-hour tactile hand teleoperation datasets into a composable contact-snippet graph that a coding agent plans over, fits via stereo vision and touch, and compiles for unseen dexterous tasks.",
+      "tldr_zh": "提出“数据集即策略”（DaP），按手-物接触状态变化将 300 小时触觉灵巧手数据切分为可组合接触片段图，由编码智能体规划路径并结合立体视觉与指尖触觉适配编译至未见灵巧任务。",
+      "summary_en": "Segments 300-hour tactile hand teleoperation datasets into a composable contact-snippet graph that a coding agent plans over, fits via stereo vision and touch, and compiles for unseen dexterous tasks.",
+      "summary_zh": "提出“数据集即策略”（DaP），按手-物接触状态变化将 300 小时触觉灵巧手数据切分为可组合接触片段图，由编码智能体规划路径并结合立体视觉与指尖触觉适配编译至未见灵巧任务。",
+      "analysis_en": "Unlocks contact-rich multi-fingered manipulation for coding agents without new demonstrations or policy retraining, also generating data to distill faster VLAs.",
+      "analysis_zh": "弥补纯编码智能体难以手写精细多指接触动作的短板，使离线人类遥操作数据集转化为可组合、可零样本泛化的灵巧技能记忆图。",
+      "bibtex": "@misc{arxiv2612_14378,\n  author = {Jingliang Li and Daoyuan Zhu and Jindou Jia and Jiahua Dong and Tuo An and Yuxuan Hu and Yuman Gao and Jianfei Yang},\n  title = {{Dataset as Policy: Generalizing Dexterity through Agentic Composition}},\n  year = {2026},\n  howpublished = {arXiv:2612.14378},\n  url = {https://arxiv.org/abs/2612.14378}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.14378"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://jingliangli.com/DaP/"
+        }
+      ],
+      "project_url": "https://jingliangli.com/DaP/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.10606",
+      "bibkey": "arxiv2612_10606",
+      "title": "AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases",
+      "authors": [
+        "Yijie Liao",
+        "Tianrun Huang",
+        "Siheng Wang",
+        "Xin Fei",
+        "Miaomiao Dai",
+        "Yuner Zhang",
+        "Zeyu Xiao",
+        "Yiwen Hou",
+        "Chongkai Gao",
+        "Lin Shao"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10606",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "spatial",
+        "tactile"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Autonomously discovers and compiles recurring functional contact transitions into a compact white-box basis of ~23 dexterous skills spanning 164/165 unseen manipulation tasks.",
+      "tldr_zh": "以物体为中心的功能接触骨架引导离线物理搜索（AgentDexSpan），自动发掘并将高频物理接触转换编译为仅含二十余个白盒灵巧技能的紧凑基底，零样本组合覆盖 164/165 项未见任务。",
+      "summary_en": "Autonomously discovers and compiles recurring functional contact transitions into a compact white-box basis of ~23 dexterous skills spanning 164/165 unseen manipulation tasks.",
+      "summary_zh": "以物体为中心的功能接触骨架引导离线物理搜索（AgentDexSpan），自动发掘并将高频物理接触转换编译为仅含二十余个白盒灵巧技能的紧凑基底，零样本组合覆盖 164/165 项未见任务。",
+      "analysis_en": "Demonstrates diminishing basis growth as task diversity scales, amortizing physical exploration into a transferable cross-embodiment white-box skill span.",
+      "analysis_zh": "揭示多样化灵巧操作背后存在极低维的可组合白盒技能基底，编译后的技能库可跨平台与真机零修改复用。",
+      "bibtex": "@misc{arxiv2612_10606,\n  author = {Yijie Liao and Tianrun Huang and Siheng Wang and Xin Fei and Miaomiao Dai and Yuner Zhang and Zeyu Xiao and Yiwen Hou and Chongkai Gao and Lin Shao},\n  title = {{AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases}},\n  year = {2026},\n  howpublished = {arXiv:2612.10606},\n  url = {https://arxiv.org/abs/2612.10606}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.10606"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.10332",
+      "bibkey": "arxiv2612_10332",
+      "title": "Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding",
+      "authors": [
+        "Shunkai Zhou",
+        "Puzhen Yuan",
+        "Yanjiang Guo",
+        "Yingdian Cao",
+        "Jianyu Chen",
+        "Hongbin Zha"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10332",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Analyzes policy rollouts to synthesize a single autonomous perturbation-and-recovery Python program that collects targeted OOD DAgger data without further agent calls at rollout time.",
+      "tldr_zh": "由通用智能体分析端到端策略失败轨迹并一次性合成包含主动扰动与纠偏动作的独立恢复程序（Code as DAgger），随后脱离大模型自主运行采集大规模分布外恢复数据反哺策略训练。",
+      "summary_en": "Analyzes policy rollouts to synthesize a single autonomous perturbation-and-recovery Python program that collects targeted OOD DAgger data without further agent calls at rollout time.",
+      "summary_zh": "由通用智能体分析端到端策略失败轨迹并一次性合成包含主动扰动与纠偏动作的独立恢复程序（Code as DAgger），随后脱离大模型自主运行采集大规模分布外恢复数据反哺策略训练。",
+      "analysis_en": "Amortizes agentic reasoning into a compiled recovery-data generator, more than doubling VLA recovery success on RoboDojo.",
+      "analysis_zh": "将昂贵的在线智能体纠错编译为可自主批量运行的恢复数据生成代码，低成本攻克模仿学习分布外恢复难题。",
+      "bibtex": "@misc{arxiv2612_10332,\n  author = {Shunkai Zhou and Puzhen Yuan and Yanjiang Guo and Yingdian Cao and Jianyu Chen and Hongbin Zha},\n  title = {{Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding}},\n  year = {2026},\n  howpublished = {arXiv:2612.10332},\n  url = {https://arxiv.org/abs/2612.10332}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.10332"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://shunkaizhou.github.io/code-as-dagger/"
+        }
+      ],
+      "project_url": "https://shunkaizhou.github.io/code-as-dagger/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.08837",
+      "bibkey": "arxiv2612_08837",
+      "title": "RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice",
+      "authors": [
+        "Wenjing Tang",
+        "Jintian Cai",
+        "Yuan Liu",
+        "Jingwen Shang",
+        "Cewu Lu",
+        "Panpan Cai"
+      ],
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08837",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "spatial",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Reconstructs target household scenes from passive video and orchestrates self-tasked multi-agent coding practice over a multi-task graph to compile reusable skill and experience libraries.",
+      "tldr_zh": "从目标场景被动视频重建交互数字孪生并构建多任务图调度自主练习（RoboEden），由多编码智能体团队闭环试错编译可复用技能库与经验库，大幅降低部署期在线推理开销。",
+      "summary_en": "Reconstructs target household scenes from passive video and orchestrates self-tasked multi-agent coding practice over a multi-task graph to compile reusable skill and experience libraries.",
+      "summary_zh": "从目标场景被动视频重建交互数字孪生并构建多任务图调度自主练习（RoboEden），由多编码智能体团队闭环试错编译可复用技能库与经验库，大幅降低部署期在线推理开销。",
+      "analysis_en": "Shifts long-horizon household skill acquisition into pre-deployment self-tasked digital-twin practice.",
+      "analysis_zh": "在正式部署前围绕目标环境自主构想长程任务并沉淀可复用技能与经验库，使高达 24 步的长程家务成功率达到极高水平。",
+      "bibtex": "@misc{arxiv2612_08837,\n  author = {Wenjing Tang and Jintian Cai and Yuan Liu and Jingwen Shang and Cewu Lu and Panpan Cai},\n  title = {{RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice}},\n  year = {2026},\n  howpublished = {arXiv:2612.08837},\n  url = {https://arxiv.org/abs/2612.08837}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.08837"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.07934",
+      "bibkey": "arxiv2612_07934",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "authors": [
+        "Junyi Zhang",
+        "Wenli Xiao",
+        "Zihan Wang",
+        "Jiaxin Ge",
+        "Chuyao Fu",
+        "Haozhe Jiang",
+        "Ken Zheng",
+        "Shaofeng Yin",
+        "Xiuyu Li",
+        "Pieter Abbeel",
+        "Guanya Shi",
+        "Trevor Darrell",
+        "Angjoo Kanazawa",
+        "Haiwen Feng"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07934",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Introduces robot-dev agents (Cléo) that autonomously build simulation environments, synthesize data, train fast reactive policies, and iterate full-stack robot development with zero human demos.",
+      "tldr_zh": "提出从“使用机器人（Robot-Use）”迈向“开发机器人（Robot-Dev）”的新范式（Cléo）：在开发期由智能体自主搭建仿真环境、生成数据、训练并迭代高速实时控制策略，实现零人类示教端到端真机部署。",
+      "summary_en": "Introduces robot-dev agents (Cléo) that autonomously build simulation environments, synthesize data, train fast reactive policies, and iterate full-stack robot development with zero human demos.",
+      "summary_zh": "提出从“使用机器人（Robot-Use）”迈向“开发机器人（Robot-Dev）”的新范式（Cléo）：在开发期由智能体自主搭建仿真环境、生成数据、训练并迭代高速实时控制策略，实现零人类示教端到端真机部署。",
+      "analysis_en": "Separates slow System 2 development-time reasoning from agile, forceful, high-frequency real-time deployment control.",
+      "analysis_zh": "将慢思考完全置于离线全栈开发闭环，使部署于实体机器人的产出策略兼具高频反应速度、高精度与强接触力控。",
+      "bibtex": "@misc{arxiv2612_07934,\n  author = {Junyi Zhang and Wenli Xiao and Zihan Wang and Jiaxin Ge and Chuyao Fu and Haozhe Jiang and Ken Zheng and Shaofeng Yin and Xiuyu Li and Pieter Abbeel and Guanya Shi and Trevor Darrell and Angjoo Kanazawa and Haiwen Feng},\n  title = {{Cléo: From Robot-Use To Robot-Dev Agents}},\n  year = {2026},\n  howpublished = {arXiv:2612.07934},\n  url = {https://arxiv.org/abs/2612.07934}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.07934"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://cleo.blog/"
+        }
+      ],
+      "project_url": "https://cleo.blog/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.07080",
+      "bibkey": "arxiv2612_07080",
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "authors": [
+        "Zheng Sun",
+        "Ge Wang",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Rui Zhang",
+        "Qiang He",
+        "Zhiqi Xiao",
+        "Yi Zhong",
+        "Quanxing Pan",
+        "Ye Tian",
+        "Lin Shao"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07080",
+      "code_url": "https://github.com/Embodion/BennuFork",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Scales development-time coding effort via Sprout-and-Graft parallel agent forks with pre-registered paired gates, compiling frozen LLM-free controllers reaching 81.0% on RoboDojo.",
+      "tldr_zh": "提出“萌芽-嫁接”（Sprout-and-Graft）开发期并行分支扩展协议（BennuFork）：主干停滞时分叉多路编码智能体独立验证假设，经预注册配对门控筛选合并，编译出推理期零 LLM 调用的纯代码策略。",
+      "summary_en": "Scales development-time coding effort via Sprout-and-Graft parallel agent forks with pre-registered paired gates, compiling frozen LLM-free controllers reaching 81.0% on RoboDojo.",
+      "summary_zh": "提出“萌芽-嫁接”（Sprout-and-Graft）开发期并行分支扩展协议（BennuFork）：主干停滞时分叉多路编码智能体独立验证假设，经预注册配对门控筛选合并，编译出推理期零 LLM 调用的纯代码策略。",
+      "analysis_en": "Proves scaling development-time agent forks with rigorous paired statistical gates outperforms runtime frontier-LLM harnesses at zero inference token cost.",
+      "analysis_zh": "以预注册配对检验杜绝仿真随机噪声误判，通过开发期并行探索编译出超越在线前沿大模型 Harness 的零推理成本控制代码。",
+      "bibtex": "@misc{arxiv2612_07080,\n  author = {Zheng Sun and Ge Wang and Mingkai Jia and Ziyue Zhu and Rui Zhang and Qiang He and Zhiqi Xiao and Yi Zhong and Quanxing Pan and Ye Tian and Lin Shao},\n  title = {{BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies}},\n  year = {2026},\n  howpublished = {arXiv:2612.07080},\n  url = {https://arxiv.org/abs/2612.07080}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.07080"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://embodion.github.io/BennuFork/"
+        }
+      ],
+      "project_url": "https://embodion.github.io/BennuFork/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.06252",
+      "bibkey": "arxiv2612_06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "code_url": "https://github.com/XinyueZhuXY/agentic-data-curation",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Deploys coding agents to iteratively write demonstration-generation code, diagnose trained policy failures, and refine data curation and training recipes to match privileged-code success.",
+      "tldr_zh": "提出智能体数据策展范式（Agentic Data Curation），由编码智能体自主编写示教生成代码、训练并剖析策略失败根因（如停顿与歧义轨迹），迭代优化数据与训练配方将策略成功率拉升至特权代码水平。",
+      "summary_en": "Deploys coding agents to iteratively write demonstration-generation code, diagnose trained policy failures, and refine data curation and training recipes to match privileged-code success.",
+      "summary_zh": "提出智能体数据策展范式（Agentic Data Curation），由编码智能体自主编写示教生成代码、训练并剖析策略失败根因（如停顿与歧义轨迹），迭代优化数据与训练配方将策略成功率拉升至特权代码水平。",
+      "analysis_en": "Closes the teacher-student gap across BC-RNN and VLA models by automating failure-driven data-code debugging.",
+      "analysis_zh": "证明编码智能体不仅能写控制程序，更能自主闭环迭代数据生成代码与训练配方，将基准策略平均成功率从 39.7% 跃升至 98.0%。",
+      "bibtex": "@misc{arxiv2612_06252,\n  author = {Xinyue Zhu and Shuangyu Xie and Kaiyuan Chen and Uksang Yoo and Yuke Zhu and Linxi Fan and Spencer Huang and Ken Goldberg},\n  title = {{Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates}},\n  year = {2026},\n  howpublished = {arXiv:2612.06252},\n  url = {https://arxiv.org/abs/2612.06252}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06252"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://xinyuezhu.com/agentic-data-curation/"
+        }
+      ],
+      "project_url": "https://xinyuezhu.com/agentic-data-curation/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.00846",
+      "bibkey": "arxiv2612_00846",
+      "title": "ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis",
+      "authors": [
+        "Makoto Sato",
+        "Nobuaki Fukuchi",
+        "Kei Kase"
+      ],
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00846",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "planning",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Orchestrates coding agents to synthesize, verify, and archive reusable TAMP task models, predicate tests, and trajectory checkers for demonstration-free robot data generation.",
+      "tldr_zh": "编排编码智能体直接依据语言指令与场景几何构建并修复可复用的 TAMP 任务模型、谓词检测器与运动采样器（ORCAs），并利用归档代码库加速新任务程序合成与免大模型批量示教生成。",
+      "summary_en": "Orchestrates coding agents to synthesize, verify, and archive reusable TAMP task models, predicate tests, and trajectory checkers for demonstration-free robot data generation.",
+      "summary_zh": "编排编码智能体直接依据语言指令与场景几何构建并修复可复用的 TAMP 任务模型、谓词检测器与运动采样器（ORCAs），并利用归档代码库加速新任务程序合成与免大模型批量示教生成。",
+      "analysis_en": "Demonstrates archived planning-program memory boosts task coverage under scene and goal perturbations within fixed token budgets.",
+      "analysis_zh": "通过历史规划程序档案复用显著提升固定预算下的新任务覆盖率，支持零源示范快速构建可迁移真机的千级高质量示教集。",
+      "bibtex": "@misc{arxiv2612_00846,\n  author = {Makoto Sato and Nobuaki Fukuchi and Kei Kase},\n  title = {{ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis}},\n  year = {2026},\n  howpublished = {arXiv:2612.00846},\n  url = {https://arxiv.org/abs/2612.00846}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.00846"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2611.36564",
+      "bibkey": "arxiv2611_36564",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "authors": [
+        "Weichen Fan",
+        "Kairui Hu",
+        "Haiwen Diao",
+        "Siyuan Hu",
+        "Ziyi Wang",
+        "Ziqi Huang",
+        "Ziwei Liu"
+      ],
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36564",
+      "code_url": "https://github.com/WeichenFan/LEAP",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "semantic",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Expresses the entire feasible action family of a manipulation task in Lean 4 over a shared physical-law library, verifying sampled joint commands before physical motion via interval arithmetic.",
+      "tldr_zh": "提出“形式化证明语言即策略”（LEAP），令大模型基于共享物理定律库将任务全部可行动作族编写为 Lean 4 规范，并在机器人移动前利用精确区间算术或 Lean 内核形式化核验采样关节指令。",
+      "summary_en": "Expresses the entire feasible action family of a manipulation task in Lean 4 over a shared physical-law library, verifying sampled joint commands before physical motion via interval arithmetic.",
+      "summary_zh": "提出“形式化证明语言即策略”（LEAP），令大模型基于共享物理定律库将任务全部可行动作族编写为 Lean 4 规范，并在机器人移动前利用精确区间算术或 Lean 内核形式化核验采样关节指令。",
+      "analysis_en": "Reverses trial-and-error execution by formally defining and verifying constraint-satisfying action sets prior to actuation.",
+      "analysis_zh": "突破传统单动作试错范式，先形式化界定物理与构型约束下的完整可行动作集合再执行前验，为高安全 RUA 提供可验证动作表征。",
+      "bibtex": "@misc{arxiv2611_36564,\n  author = {Weichen Fan and Kairui Hu and Haiwen Diao and Siyuan Hu and Ziyi Wang and Ziqi Huang and Ziwei Liu},\n  title = {{LEAP: Lean as Policy for Verifiable Robot Control}},\n  year = {2026},\n  howpublished = {arXiv:2611.36564},\n  url = {https://arxiv.org/abs/2611.36564}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.36564"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://lean-as-policy.github.io/"
+        }
+      ],
+      "project_url": "https://lean-as-policy.github.io/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2610.36533",
+      "bibkey": "arxiv2610_36533",
+      "title": "RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding",
+      "authors": [
+        "Buzhao Liu",
+        "Jianing Ye",
+        "Xiu Yuan",
+        "Yangtong Feng",
+        "Chengsong Huang",
+        "Tyler Dinh",
+        "Yevgeniy Vorobeychik",
+        "Ning Zhang",
+        "Chongjie Zhang"
+      ],
+      "date": "2026-10-27",
+      "url": "https://arxiv.org/abs/2610.36533",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "semantic",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Pairs a transferable hierarchical affordance, spatial-relation, and executable-skill knowledge base with self-designed physical hypothesis experiments for autonomous robot program search.",
+      "tldr_zh": "围绕物体、场景与交互三层物理理解构建机器人程序搜索框架（RoboAuto），集成可跨仿真器与构型迁移的分层可供性-技能知识库及主动自设计物理假设验证实验。",
+      "summary_en": "Pairs a transferable hierarchical affordance, spatial-relation, and executable-skill knowledge base with self-designed physical hypothesis experiments for autonomous robot program search.",
+      "summary_zh": "围绕物体、场景与交互三层物理理解构建机器人程序搜索框架（RoboAuto），集成可跨仿真器与构型迁移的分层可供性-技能知识库及主动自设计物理假设验证实验。",
+      "analysis_en": "Shows robot program search scales monotonically with the size of a structured physical-effect knowledge base.",
+      "analysis_zh": "通过结构化分层物理知识库与主动阶段效应验证实验显著提升长时程操作程序搜索成功率，并验证知识库规模扩展红利。",
+      "bibtex": "@misc{arxiv2610_36533,\n  author = {Buzhao Liu and Jianing Ye and Xiu Yuan and Yangtong Feng and Chengsong Huang and Tyler Dinh and Yevgeniy Vorobeychik and Ning Zhang and Chongjie Zhang},\n  title = {{RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding}},\n  year = {2026},\n  howpublished = {arXiv:2610.36533},\n  url = {https://arxiv.org/abs/2610.36533}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.36533"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://roboauto-ai.github.io/"
+        }
+      ],
+      "project_url": "https://roboauto-ai.github.io/",
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2609.29394",
+      "bibkey": "arxiv2609_29394",
+      "title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+      "authors": [
+        "Zexi Li",
+        "Yehang Zhang",
+        "Haojian Huang",
+        "Bohan Zhou",
+        "Wenqian Li",
+        "Chenxu Wang",
+        "Yifan Chang",
+        "Yangkai Wei",
+        "Tianyi Zhang",
+        "Ying-Cong Chen",
+        "Kaiwen Zhou",
+        "Yinchuan Li",
+        "James Cheng"
+      ],
+      "date": "2026-09-24",
+      "url": "https://arxiv.org/abs/2609.29394",
+      "code_url": "https://github.com/Robo-Harness/racap",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--compiled-skills",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--compiled-skills"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "episodic",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Moves coding into an offline self-evolution phase compiling typed Policy APIs while a ReAct runtime (distillable to 8B) uses working and long-term experience memory without editing source code.",
+      "tldr_zh": "将代码生成前移至离线课程自进化阶段以沉淀强类型策略 API（RACaP），部署期仅由 ReAct 循环结合任务工作记忆、长期经验记忆与视觉反馈调用冻结 API，并支持蒸馏至 8B 端侧模型。",
+      "summary_en": "Moves coding into an offline self-evolution phase compiling typed Policy APIs while a ReAct runtime (distillable to 8B) uses working and long-term experience memory without editing source code.",
+      "summary_zh": "将代码生成前移至离线课程自进化阶段以沉淀强类型策略 API（RACaP），部署期仅由 ReAct 循环结合任务工作记忆、长期经验记忆与视觉反馈调用冻结 API，并支持蒸馏至 8B 端侧模型。",
+      "analysis_en": "Eliminates runtime code-repair latency while achieving 2.5x higher LIBERO-PRO success than online Code-as-Policy baselines.",
+      "analysis_zh": "解耦离线可复用物理机制编程与在线轻量 ReAct 记忆决策，兼顾跨任务演化能力与 13 倍端侧决策加速。",
+      "bibtex": "@misc{arxiv2609_29394,\n  author = {Zexi Li and Yehang Zhang and Haojian Huang and Bohan Zhou and Wenqian Li and Chenxu Wang and Yifan Chang and Yangkai Wei and Tianyi Zhang and Ying-Cong Chen and Kaiwen Zhou and Yinchuan Li and James Cheng},\n  title = {{RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning}},\n  year = {2026},\n  howpublished = {arXiv:2609.29394},\n  url = {https://arxiv.org/abs/2609.29394}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.29394"
+        }
+      ],
+      "method_family": "procedural-harness"
+    },
+    {
+      "id": "2612.17172",
+      "bibkey": "arxiv2612_17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "code_url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "kv",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Unifies action, reasoning, and memory in executable code via line-level Residual Contextual Reasoning (RCR), training an open 27B RUA with ~1 s turn latency and 18–45x lower token usage.",
+      "tldr_zh": "提出残差上下文推理（RCR / PyRUA-Coder 1.0），以行级语义注释替代冗长独立思维链，使可执行代码同时承载动作、推理与记忆，经蒸馏与强化学习训得 27B 开源实时 RUA（单轮约 1 秒）。",
+      "summary_en": "Unifies action, reasoning, and memory in executable code via line-level Residual Contextual Reasoning (RCR), training an open 27B RUA with ~1 s turn latency and 18–45x lower token usage.",
+      "summary_zh": "提出残差上下文推理（RCR / PyRUA-Coder 1.0），以行级语义注释替代冗长独立思维链，使可执行代码同时承载动作、推理与记忆，经蒸馏与强化学习训得 27B 开源实时 RUA（单轮约 1 秒）。",
+      "analysis_en": "Demonstrates code augmented with residual semantic annotations acts as a compact shared substrate for action, reasoning, and memory across unseen dual-arm robots.",
+      "analysis_zh": "洞察代码天然蕴含空间关系与组合逻辑，仅保留代码之外的残差上下文记忆即实现 18–45 倍 Token 压缩与跨未见双臂真机零样本实时控制。",
+      "bibtex": "@misc{arxiv2612_17172,\n  author = {Ruiyang Si and Guodong Lv and Jiayu Huang and Haoqing Wang and Xiaoyi Zhang and Kewei Zhang and Feixiang Ruan and Yintianrun Zhang and Yufan Deng and Yichen Liu and Xu Huang and Ye Huang and Yihao Zhang and Hao Chen and Shukai Gong and Duomin Wang and Haiwen Feng and Xiuyu Li and Zhen Dong and Daquan Zhou},\n  title = {{PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent}},\n  year = {2026},\n  howpublished = {arXiv:2612.17172},\n  url = {https://arxiv.org/abs/2612.17172}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.17172"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+        }
+      ],
+      "project_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2612.16356",
+      "bibkey": "arxiv2612_16356",
+      "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+      "authors": [
+        "Dijia Zhan",
+        "Zhuo Li",
+        "Songhua Yang",
+        "Xuemiao Xu",
+        "Jie Tang"
+      ],
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16356",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "kv",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Decodes continuous trajectory chunks directly in one forward pass via a dedicated frozen-LM-head sub-vocabulary while reusing the cached KV prefix whenever deliberative reasoning or tool calls occur.",
+      "tldr_zh": "在预训练 VLM 单一生成流内统一多模态推理、工具调用与连续轨迹块生成（Unified-RUA）：无需外接动作头或 3D 管线，首 Token 决定即时输出动作子词表或复用缓存 KV 前缀进入深思与工具调用。",
+      "summary_en": "Decodes continuous trajectory chunks directly in one forward pass via a dedicated frozen-LM-head sub-vocabulary while reusing the cached KV prefix whenever deliberative reasoning or tool calls occur.",
+      "summary_zh": "在预训练 VLM 单一生成流内统一多模态推理、工具调用与连续轨迹块生成（Unified-RUA）：无需外接动作头或 3D 管线，首 Token 决定即时输出动作子词表或复用缓存 KV 前缀进入深思与工具调用。",
+      "analysis_en": "Unifies fast continuous motor chunking and prefix-cached deliberative tool use inside a single 4B model with zero action-token leakage.",
+      "analysis_zh": "实现单一紧凑主干内“快动作直出”与“复用前缀缓存慢思考/工具调用”的无缝切换，且完整保留原有视觉问答与工具能力。",
+      "bibtex": "@misc{arxiv2612_16356,\n  author = {Dijia Zhan and Zhuo Li and Songhua Yang and Xuemiao Xu and Jie Tang},\n  title = {{Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent}},\n  year = {2026},\n  howpublished = {arXiv:2612.16356},\n  url = {https://arxiv.org/abs/2612.16356}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.16356"
+        }
+      ],
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2612.15470",
+      "bibkey": "arxiv2612_15470",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15470",
+      "code_url": "https://github.com/manifoldai-research/phycoder",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "semantic",
+        "runtime"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Trains a native 27B physical coding RUA from binary rewards inside a constant-context Markov state of live RGB views and verified physical receipts via SPARK RL (10x less compute, zero overflow).",
+      "tldr_zh": "提出原生真机物理编码模型（Phycoder）与高效强化学习框架 SPARK：在实时 RGB 与已验证物理回执构成的恒定长度马尔可夫状态内直接输出 6-DoF 代码块，零示范、零 3D 外接工具且杜绝上下文溢出。",
+      "summary_en": "Trains a native 27B physical coding RUA from binary rewards inside a constant-context Markov state of live RGB views and verified physical receipts via SPARK RL (10x less compute, zero overflow).",
+      "summary_zh": "提出原生真机物理编码模型（Phycoder）与高效强化学习框架 SPARK：在实时 RGB 与已验证物理回执构成的恒定长度马尔可夫状态内直接输出 6-DoF 代码块，零示范、零 3D 外接工具且杜绝上下文溢出。",
+      "analysis_en": "Breaks the 256K transcript-bloat bottleneck of multi-turn RUA RL by separating per-turn deliberation from a constant receipt-grounded state.",
+      "analysis_zh": "精准定位多轮强化学习中“单轮思考深度”与“跨轮转录长度”混叠的症结，以恒定物理回执状态压缩 10 倍算力并大幅提升初始状态鲁棒性。",
+      "bibtex": "@misc{arxiv2612_15470,\n  author = {Xvyuan Liu and Honglin Zhang and Zhiheng Zheng and Zhaolu Wang and Zhuohang Li and Jingbo Xu and Yuwei Du and Jianjie Fang and Xin Zhang and Rongze Tang and Wentao Jiang and Zinuo Zhang and Changxi Wen and Xinchang Zhang and Zekai Chen and Lihong Wang and Liangwei Qin and Yiping Ma and Shuohang Zhang and Haisheng Su and Fengli Xu and Chen Gao and Wei Wu and Yong Li},\n  title = {{Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use}},\n  year = {2026},\n  howpublished = {arXiv:2612.15470},\n  url = {https://arxiv.org/abs/2612.15470}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.15470"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://manifoldai-research.github.io/phycoder/"
+        }
+      ],
+      "project_url": "https://manifoldai-research.github.io/phycoder/",
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2612.13580",
+      "bibkey": "arxiv2612_13580",
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
+      "authors": [
+        "Lin Yao"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13580",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "runtime",
+        "tactile"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Externalizes stopping to a 1-token Quick Spotter and 0 ms contact reflexes, lifting blindfolded micro-actions into amortized Action Queues optimized via Preemption-Aware Policy GRPO.",
+      "tldr_zh": "提出慢启动-快执行框架（FlashRUA），将视觉终止外置给单 Token 快速观察器与 0 ms 接触反射，经 AST 参数提升生成摊销动作队列，并结合抢占感知 GRPO 与事后队列拼接训练 7B 规划器。",
+      "summary_en": "Externalizes stopping to a 1-token Quick Spotter and 0 ms contact reflexes, lifting blindfolded micro-actions into amortized Action Queues optimized via Preemption-Aware Policy GRPO.",
+      "summary_zh": "提出慢启动-快执行框架（FlashRUA），将视觉终止外置给单 Token 快速观察器与 0 ms 接触反射，经 AST 参数提升生成摊销动作队列，并结合抢占感知 GRPO 与事后队列拼接训练 7B 规划器。",
+      "analysis_en": "Cuts VLM wakeups by 2.8–16x while preserving closed-loop preemptive safety through sub-millisecond tactile/visual interrupts.",
+      "analysis_zh": "通过剥离技能内嵌感知与可抢占摊销动作队列，在保持闭环安全的同时大幅削减大模型唤醒次数与端到端物理耗时。",
+      "bibtex": "@misc{arxiv2612_13580,\n  author = {Lin Yao},\n  title = {{FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL}},\n  year = {2026},\n  howpublished = {arXiv:2612.13580},\n  url = {https://arxiv.org/abs/2612.13580}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.13580"
+        }
+      ],
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2612.12289",
+      "bibkey": "arxiv2612_12289",
+      "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+      "authors": [
+        "Jason Chen",
+        "Toan Nguyen",
+        "Yue Wang",
+        "Daniel Seita"
+      ],
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12289",
+      "code_url": "https://github.com/jasoon-chen/AgentMimic",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Uses a closed loop of four frontier LLM agents to inspect internal features and directly edit pretrained humanoid policy weights without gradients or training data for cross-embodiment transfer.",
+      "tldr_zh": "构建四智能体闭环直接剖析预训练人形全身跟踪策略的内部特征并实施免梯度权重空间编辑（AgentMimic），无需重训与原数据即将 Unitree G1 策略迁移至体型动力学迥异的 Unitree H2 真机。",
+      "summary_en": "Uses a closed loop of four frontier LLM agents to inspect internal features and directly edit pretrained humanoid policy weights without gradients or training data for cross-embodiment transfer.",
+      "summary_zh": "构建四智能体闭环直接剖析预训练人形全身跟踪策略的内部特征并实施免梯度权重空间编辑（AgentMimic），无需重训与原数据即将 Unitree G1 策略迁移至体型动力学迥异的 Unitree H2 真机。",
+      "analysis_en": "Extends agentic self-improvement from external harnesses into interpretable, reasoning-driven direct policy weight editing.",
+      "analysis_zh": "将智能体推理与诊断从外围 Harness 推进至策略神经网络权重内部编辑，开辟免 GPU 重训跨构型人形迁移新路径。",
+      "bibtex": "@misc{arxiv2612_12289,\n  author = {Jason Chen and Toan Nguyen and Yue Wang and Daniel Seita},\n  title = {{AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing}},\n  year = {2026},\n  howpublished = {arXiv:2612.12289},\n  url = {https://arxiv.org/abs/2612.12289}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.12289"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://agentmimic.github.io/"
+        }
+      ],
+      "project_url": "https://agentmimic.github.io/",
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2611.31117",
+      "bibkey": "arxiv2611_31117",
+      "title": "Self-Upgrading Embodied Agents",
+      "authors": [
+        "Jiajun Fan",
+        "Neil He",
+        "Qinglong Zheng",
+        "Changyi Yang",
+        "Tong Wei",
+        "Andy Mao",
+        "Zetian Li",
+        "Chaoran Cheng",
+        "Hui Ren",
+        "Ruihan Guo",
+        "Xianrui Zhong",
+        "Xizheng Yu",
+        "Jingyuan Li",
+        "Xi Zhu",
+        "Kaiqu Liang",
+        "Chang Xu",
+        "Zun Qian",
+        "Zidi Xiong",
+        "Yuezhu Zhao",
+        "Xu Huang",
+        "Ge Liu"
+      ],
+      "date": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31117",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "episodic",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Introduces an embodied 27B agent that reviews its daytime logs at night, traces failure habits in hidden states, edits its own weight tensor, and self-validates retention without gradients.",
+      "tldr_zh": "提出具备夜间自升级能力的具身智能体：白天在家庭环境执行任务并记录日志，夜间自主审阅记录定位隐状态中的低效习惯方向、直接改写自身权重张量，并经自我实践考核验证无退化后永久保留。",
+      "summary_en": "Introduces an embodied 27B agent that reviews its daytime logs at night, traces failure habits in hidden states, edits its own weight tensor, and self-validates retention without gradients.",
+      "summary_zh": "提出具备夜间自升级能力的具身智能体：白天在家庭环境执行任务并记录日志，夜间自主审阅记录定位隐状态中的低效习惯方向、直接改写自身权重张量，并经自我实践考核验证无退化后永久保留。",
+      "analysis_en": "Consolidates episodic runtime experience directly into parametric weights across multiple nights with zero extra per-step inference cost.",
+      "analysis_zh": "打通“日间情景经验积累→夜间无梯度权重空间自编程→自我回归考核保留”的终身持续进化闭环，实现零推理增量开销的跨夜能力跃迁。",
+      "bibtex": "@misc{arxiv2611_31117,\n  author = {Jiajun Fan and Neil He and Qinglong Zheng and Changyi Yang and Tong Wei and Andy Mao and Zetian Li and Chaoran Cheng and Hui Ren and Ruihan Guo and Xianrui Zhong and Xizheng Yu and Jingyuan Li and Xi Zhu and Kaiqu Liang and Chang Xu and Zun Qian and Zidi Xiong and Yuezhu Zhao and Xu Huang and Ge Liu},\n  title = {{Self-Upgrading Embodied Agents}},\n  year = {2026},\n  howpublished = {arXiv:2611.31117},\n  url = {https://arxiv.org/abs/2611.31117}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.31117"
+        }
+      ],
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2611.26196",
+      "bibkey": "arxiv2611_26196",
+      "title": "EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL",
+      "authors": [
+        "Wei Dai",
+        "Jinkun Liu",
+        "Jiayi Chen",
+        "Han Liu",
+        "Wenbo Ding",
+        "Shaolun Huang"
+      ],
+      "date": "2026-11-19",
+      "url": "https://arxiv.org/abs/2611.26196",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Combines black-box teacher trajectory synthesis, vision-language SFT, and runtime-error-penalized online RL over a single primitive-free Python EEF tool, lifting a 9B VLM from 0% to 84%.",
+      "tldr_zh": "构建贯通黑盒教师合成、视觉-语言全量微调与带运行时错误惩罚在线强化学习的端到端 RUA 后训练栈（EmbodyAgent），在单一无原语 Python 末端执行工具上将 9B 开源 VLM 留出成功率从 0% 提升至 84%。",
+      "summary_en": "Combines black-box teacher trajectory synthesis, vision-language SFT, and runtime-error-penalized online RL over a single primitive-free Python EEF tool, lifting a 9B VLM from 0% to 84%.",
+      "summary_zh": "构建贯通黑盒教师合成、视觉-语言全量微调与带运行时错误惩罚在线强化学习的端到端 RUA 后训练栈（EmbodyAgent），在单一无原语 Python 末端执行工具上将 9B 开源 VLM 留出成功率从 0% 提升至 84%。",
+      "analysis_en": "Identifies and mitigates a self-reinforcing code runtime-error mode during outcome-based agentic RL for robot control.",
+      "analysis_zh": "揭示结果驱动代码强化学习中易诱发自强化运行时报错的失效模式，并通过分类监控与采样策展稳定端侧 9B 编码机器人训练。",
+      "bibtex": "@misc{arxiv2611_26196,\n  author = {Wei Dai and Jinkun Liu and Jiayi Chen and Han Liu and Wenbo Ding and Shaolun Huang},\n  title = {{EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL}},\n  year = {2026},\n  howpublished = {arXiv:2611.26196},\n  url = {https://arxiv.org/abs/2611.26196}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.26196"
+        }
+      ],
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2610.28589",
+      "bibkey": "arxiv2610_28589",
+      "title": "AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics",
+      "authors": [
+        "Xinxin Liu",
+        "Bingxin Xu",
+        "Wenrui Bao",
+        "Ming Li",
+        "Wentao Bao",
+        "Chen Chen",
+        "Yuzhang Shang"
+      ],
+      "date": "2026-10-20",
+      "url": "https://arxiv.org/abs/2610.28589",
+      "code_url": "https://github.com/xinxinliu-ai/AgenticRoboRL",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "procedural",
+        "planning",
+        "reflection"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Post-trains compact open robot planners via SFT and multi-turn RL using harness-specific adapters unifying VLA skill calls and control-code generation, lifting a 9B planner from 18.1% to 71.0%.",
+      "tldr_zh": "将编码智能体后训练范式引入智能体机器人规划器（AgenticRoboRL），通过兼容 VLA 技能调用与控制代码生成的 Harness 适配器衔接多轮交互与结果奖励，使 9B 规划器在无外部记忆下逼近带记忆闭源大模型。",
+      "summary_en": "Post-trains compact open robot planners via SFT and multi-turn RL using harness-specific adapters unifying VLA skill calls and control-code generation, lifting a 9B planner from 18.1% to 71.0%.",
+      "summary_zh": "将编码智能体后训练范式引入智能体机器人规划器（AgenticRoboRL），通过兼容 VLA 技能调用与控制代码生成的 Harness 适配器衔接多轮交互与结果奖励，使 9B 规划器在无外部记忆下逼近带记忆闭源大模型。",
+      "analysis_en": "Shows multi-turn post-training internalizes planning patterns that previously required frontier APIs plus external memory banks.",
+      "analysis_zh": "验证多轮交互强化学习可将原本依赖云端前沿模型与外部记忆库的高层具身规划能力内化至 9B 开源规划器中。",
+      "bibtex": "@misc{arxiv2610_28589,\n  author = {Xinxin Liu and Bingxin Xu and Wenrui Bao and Ming Li and Wentao Bao and Chen Chen and Yuzhang Shang},\n  title = {{AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics}},\n  year = {2026},\n  howpublished = {arXiv:2610.28589},\n  url = {https://arxiv.org/abs/2610.28589}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2610.28589"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://xinxinliu-ai.github.io/AgenticRoboRL/"
+        }
+      ],
+      "project_url": "https://xinxinliu-ai.github.io/AgenticRoboRL/",
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2609.33378",
+      "bibkey": "arxiv2609_33378",
+      "title": "Recursive Harness Distillation across Agents for Robot Manipulation",
+      "authors": [
+        "Seungyeon Kim",
+        "Junhoo Lee",
+        "Minkyu Kim",
+        "Baekseung Kim",
+        "Nojun Kwak"
+      ],
+      "date": "2026-09-27",
+      "url": "https://arxiv.org/abs/2609.33378",
+      "publication_label": null,
+      "primary_domain": "rua",
+      "primary_category": "rua--distilled-unified",
+      "domain_ids": [
+        "rua"
+      ],
+      "category_ids": [
+        "rua--distilled-unified"
+      ],
+      "mechanism_tags": [
+        "reflection",
+        "episodic",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Distills a strong agent's VLA intervention experience into a shared playbook recursively refined using a lightweight agent's execution feedback without updating model weights.",
+      "tldr_zh": "提出跨智能体递归 Harness 蒸馏框架（RHD），由强智能体将干预 VLA 失败的经验提炼为战术手册传授给轻量智能体，再依据轻量智能体的实际执行反馈递归精炼手册反哺强弱双方。",
+      "summary_en": "Distills a strong agent's VLA intervention experience into a shared playbook recursively refined using a lightweight agent's execution feedback without updating model weights.",
+      "summary_zh": "提出跨智能体递归 Harness 蒸馏框架（RHD），由强智能体将干预 VLA 失败的经验提炼为战术手册传授给轻量智能体，再依据轻量智能体的实际执行反馈递归精炼手册反哺强弱双方。",
+      "analysis_en": "Transfers deployment intervention memory from frontier teachers into compact agents via an iteratively audited text playbook.",
+      "analysis_zh": "无需更新模型参数即可通过可迭代修订的干预经验手册实现强弱智能体之间的双向能力蒸馏与共享增益。",
+      "bibtex": "@misc{arxiv2609_33378,\n  author = {Seungyeon Kim and Junhoo Lee and Minkyu Kim and Baekseung Kim and Nojun Kwak},\n  title = {{Recursive Harness Distillation across Agents for Robot Manipulation}},\n  year = {2026},\n  howpublished = {arXiv:2609.33378},\n  url = {https://arxiv.org/abs/2609.33378}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2609.33378"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://seungyeon.me/RHD"
+        }
+      ],
+      "project_url": "https://seungyeon.me/RHD",
+      "method_family": "predictive-control"
+    },
+    {
+      "id": "2612.14496",
+      "bibkey": "arxiv2612_14496",
+      "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+      "authors": [
+        "Mingjie Han",
+        "Tongyun Li",
+        "Mingyang Yin",
+        "Hanzhe Yao",
+        "Jiaao Yu",
+        "Yang Gao",
+        "Yang Li"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14496",
+      "publication_label": null,
+      "primary_domain": "agentic-robotics",
+      "primary_category": "agentic--episodic-archive",
+      "domain_ids": [
+        "agentic-robotics"
+      ],
+      "category_ids": [
+        "agentic--episodic-archive"
+      ],
+      "mechanism_tags": [
+        "episodic",
+        "spatial",
+        "semantic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Pairs a Verification-Gated Decision Loop with Dual-Perspective Episodic Memory (confirmed Query Bank + candidate-specific Scene Notes) so navigation verification failures update eligibility.",
+      "tldr_zh": "构建面向终身具身导航的审慎验证 Harness（PRUDENT-Nav），融合验证门控决策循环与双视角情景记忆（已确认查询库 + 候选物体验证笔记），将失败核验反馈转化为跨任务可复用条件经验。",
+      "summary_en": "Pairs a Verification-Gated Decision Loop with Dual-Perspective Episodic Memory (confirmed Query Bank + candidate-specific Scene Notes) so navigation verification failures update eligibility.",
+      "summary_zh": "构建面向终身具身导航的审慎验证 Harness（PRUDENT-Nav），融合验证门控决策循环与双视角情景记忆（已确认查询库 + 候选物体验证笔记），将失败核验反馈转化为跨任务可复用条件经验。",
+      "analysis_en": "Turns rejected viewpoint verifications into persistent scene notes rather than discarding failed navigation attempts.",
+      "analysis_zh": "通过记录候选目标的视角验证结论避免跨任务重复误判，在 GOAT-Bench 与严格 0.25 m 精度指标上刷新终身导航表现。",
+      "bibtex": "@misc{arxiv2612_14496,\n  author = {Mingjie Han and Tongyun Li and Mingyang Yin and Hanzhe Yao and Jiaao Yu and Yang Gao and Yang Li},\n  title = {{PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation}},\n  year = {2026},\n  howpublished = {arXiv:2612.14496},\n  url = {https://arxiv.org/abs/2612.14496}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.14496"
+        }
+      ],
+      "method_family": "episodic-retrieval"
+    },
+    {
+      "id": "2612.08956",
+      "bibkey": "arxiv2612_08956",
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "authors": [
+        "Ning Yang",
+        "Ziheng He",
+        "Jianhua Yang",
+        "Jiabing Yang",
+        "Qisen Ma",
+        "Bing Wang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang"
+      ],
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08956",
+      "code_url": "https://github.com/Yangning-k/LoopVLN_Code",
+      "publication_label": null,
+      "primary_domain": "agentic-robotics",
+      "primary_category": "agentic--revisable-ledger",
+      "domain_ids": [
+        "agentic-robotics"
+      ],
+      "category_ids": [
+        "agentic--revisable-ledger"
+      ],
+      "mechanism_tags": [
+        "planning",
+        "runtime",
+        "spatial"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Couples an outer VLM reasoning loop with an inner closed-loop VLA execution loop returning step-level execution reports upon completion, interruption, or budget exhaustion for backtracking.",
+      "tldr_zh": "提出双脑视觉语言导航 Harness（LoopVLN），由外环大模型下发局部子目标并交由内环紧凑 VLA 闭环执行，执行结束、中断或耗尽预算时返回步级状态报告驱动外环重规划与回溯。",
+      "summary_en": "Couples an outer VLM reasoning loop with an inner closed-loop VLA execution loop returning step-level execution reports upon completion, interruption, or budget exhaustion for backtracking.",
+      "summary_zh": "提出双脑视觉语言导航 Harness（LoopVLN），由外环大模型下发局部子目标并交由内环紧凑 VLA 闭环执行，执行结束、中断或耗尽预算时返回步级状态报告驱动外环重规划与回溯。",
+      "analysis_en": "Slashes high-level VLM calls by 69% and median episode time by 8.9x while maintaining verified outer-loop route backtracking.",
+      "analysis_zh": "以紧凑内环 VLA 承担常规局部连续微调、以结构化执行回执闭合外环路线回溯，在真机人形与连续导航基准上大幅降本提速。",
+      "bibtex": "@misc{arxiv2612_08956,\n  author = {Ning Yang and Ziheng He and Jianhua Yang and Jiabing Yang and Qisen Ma and Bing Wang and Jing Liu and Nianfeng Liu and Yan Huang},\n  title = {{LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation}},\n  year = {2026},\n  howpublished = {arXiv:2612.08956},\n  url = {https://arxiv.org/abs/2612.08956}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.08956"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://yangning-k.github.io/LoopVLN/"
+        }
+      ],
+      "project_url": "https://yangning-k.github.io/LoopVLN/",
+      "method_family": "task-state-planning"
+    },
+    {
+      "id": "2612.03897",
+      "bibkey": "arxiv2612_03897",
+      "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+      "authors": [
+        "Xuan Dong",
+        "Tianhao Niu",
+        "Zhe Han",
+        "Qingfu Zhu",
+        "Wanxiang Che"
+      ],
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03897",
+      "publication_label": null,
+      "primary_domain": "agentic-robotics",
+      "primary_category": "agentic--revisable-ledger",
+      "domain_ids": [
+        "agentic-robotics"
+      ],
+      "category_ids": [
+        "agentic--revisable-ledger"
+      ],
+      "mechanism_tags": [
+        "planning",
+        "episodic",
+        "runtime"
+      ],
+      "role": "survey",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Unifies deployment-time intelligence for VLAs across five axes: pre-action thinking, inference steering, pre-commit verification, online adaptation, and deployment-state memory reuse.",
+      "tldr_zh": "围绕 VLA 执行全生命周期提出“部署期智能”统一综述视角，系统归纳动作前思考、推理引导、执行前验证、在线适应与部署态内外记忆复用五大机制家族并展望自进化 VLA Harness。",
+      "summary_en": "Unifies deployment-time intelligence for VLAs across five axes: pre-action thinking, inference steering, pre-commit verification, online adaptation, and deployment-state memory reuse.",
+      "summary_zh": "围绕 VLA 执行全生命周期提出“部署期智能”统一综述视角，系统归纳动作前思考、推理引导、执行前验证、在线适应与部署态内外记忆复用五大机制家族并展望自进化 VLA Harness。",
+      "analysis_en": "Bridges static VLA pretraining literature with runtime verification, steering, and cross-episode memory reuse harnesses.",
+      "analysis_zh": "填补现有 VLA 综述偏重离线预训练而忽视运行时治理的空白，完整串联推理期验证、记忆复用与自进化外围 Harness。",
+      "bibtex": "@misc{arxiv2612_03897,\n  author = {Xuan Dong and Tianhao Niu and Zhe Han and Qingfu Zhu and Wanxiang Che},\n  title = {{Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models}},\n  year = {2026},\n  howpublished = {arXiv:2612.03897},\n  url = {https://arxiv.org/abs/2612.03897}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.03897"
+        }
+      ],
+      "method_family": "task-state-planning"
+    },
+    {
+      "id": "2612.15352",
+      "bibkey": "arxiv2612_15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "authors": [
+        "Jiaji Deng",
+        "Hao Chen",
+        "Yue Wu",
+        "Zhaoyang Liu",
+        "Bolin Ding"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15352",
+      "code_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "publication_label": null,
+      "primary_domain": "benchmarks",
+      "primary_category": "benchmarks--lifespan-safety",
+      "domain_ids": [
+        "benchmarks"
+      ],
+      "category_ids": [
+        "benchmarks--lifespan-safety"
+      ],
+      "mechanism_tags": [
+        "evaluation",
+        "reflection",
+        "episodic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Evaluates RUAs continuously across 10 consecutive workdays in 6 stateful workplaces, measuring cross-day workspace notes/code accumulation and decoupling user dialogue from physical verification.",
+      "tldr_zh": "构建跨十个连续工作日、涵盖家庭/医院/餐厅等六大真实职场的自改进 RUA 基准（Robot Daily Exam），考核有状态人机协同下跨日工作区笔记与控制代码积累，并揭示对话反馈高估物理完成度的偏差。",
+      "summary_en": "Evaluates RUAs continuously across 10 consecutive workdays in 6 stateful workplaces, measuring cross-day workspace notes/code accumulation and decoupling user dialogue from physical verification.",
+      "summary_zh": "构建跨十个连续工作日、涵盖家庭/医院/餐厅等六大真实职场的自改进 RUA 基准（Robot Daily Exam），考核有状态人机协同下跨日工作区笔记与控制代码积累，并揭示对话反馈高估物理完成度的偏差。",
+      "analysis_en": "Shows cross-day workspace memory lifts success by +13.2% across model tiers and lets hidden-constraint interactive learning overtake upfront disclosure by Days 6–10.",
+      "analysis_zh": "证明跨日记忆积累在各档位模型上均带来显著正收益，且隐藏约束下由真实交互倒逼沉淀的工作区记忆在第 6–10 天反超预先告知设定。",
+      "bibtex": "@misc{arxiv2612_15352,\n  author = {Jiaji Deng and Hao Chen and Yue Wu and Zhaoyang Liu and Bolin Ding},\n  title = {{Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work}},\n  year = {2026},\n  howpublished = {arXiv:2612.15352},\n  url = {https://arxiv.org/abs/2612.15352}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.15352"
+        },
+        {
+          "title": "Official project page",
+          "url": "http://www.robot-daily-exam.com"
+        }
+      ],
+      "project_url": "http://www.robot-daily-exam.com",
+      "method_family": "evaluation"
+    },
+    {
+      "id": "2612.10501",
+      "bibkey": "arxiv2612_10501",
+      "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+      "authors": [
+        "Bohua Zhang",
+        "Weimin Ouyang",
+        "Yi Zhang",
+        "Xiaobao Wei",
+        "Jiajun Cao",
+        "Kai Tang",
+        "Jixian Wu",
+        "Jing Xie",
+        "Ziyi Wang",
+        "Zhimo Song",
+        "Tinghao Wang",
+        "Zhiyuan Qin",
+        "Yong Dai",
+        "Jingming Zhang",
+        "Shiji Zhou",
+        "Fangyuan Zhao",
+        "Xiaozhu Ju",
+        "Jian Tang",
+        "Shanghang Zhang"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10501",
+      "code_url": "https://github.com/roboquiz/roboquiz",
+      "publication_label": null,
+      "primary_domain": "benchmarks",
+      "primary_category": "benchmarks--lifespan-safety",
+      "domain_ids": [
+        "benchmarks"
+      ],
+      "category_ids": [
+        "benchmarks--lifespan-safety"
+      ],
+      "mechanism_tags": [
+        "evaluation",
+        "reflection",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Interleaves task-aligned visual QA with online bimanual execution across 24 tasks to diagnose knowing-doing gaps and closes the loop via automated agentic harness revision.",
+      "tldr_zh": "构建面向视觉语言 RUA 的评测与演化闭环基准（e2RUA），在 24 项双臂操作回合内交错嵌入任务对齐视觉问答与在线执行进度评测，并由评测智能体依据能力画像自动修订执行 Harness。",
+      "summary_en": "Interleaves task-aligned visual QA with online bimanual execution across 24 tasks to diagnose knowing-doing gaps and closes the loop via automated agentic harness revision.",
+      "summary_zh": "构建面向视觉语言 RUA 的评测与演化闭环基准（e2RUA），在 24 项双臂操作回合内交错嵌入任务对齐视觉问答与在线执行进度评测，并由评测智能体依据能力画像自动修订执行 Harness。",
+      "analysis_en": "Proves episodes with 100% correct perception and planning QA still fail physically, while 5 rounds of trace-driven harness revision generalize to held-out tasks.",
+      "analysis_zh": "在同一回合内精准揭露“感知与规划问答全对却物理抓取失败”的知行断层，并验证闭环评测驱动 Harness 演化的跨任务迁移效果。",
+      "bibtex": "@misc{arxiv2612_10501,\n  author = {Bohua Zhang and Weimin Ouyang and Yi Zhang and Xiaobao Wei and Jiajun Cao and Kai Tang and Jixian Wu and Jing Xie and Ziyi Wang and Zhimo Song and Tinghao Wang and Zhiyuan Qin and Yong Dai and Jingming Zhang and Shiji Zhou and Fangyuan Zhao and Xiaozhu Ju and Jian Tang and Shanghang Zhang},\n  title = {{e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents}},\n  year = {2026},\n  howpublished = {arXiv:2612.10501},\n  url = {https://arxiv.org/abs/2612.10501}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.10501"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://bbbbhua1.github.io/e2RUA-page/"
+        }
+      ],
+      "project_url": "https://bbbbhua1.github.io/e2RUA-page/",
+      "method_family": "evaluation"
+    },
+    {
+      "id": "2611.31115",
+      "bibkey": "arxiv2611_31115",
+      "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+      "authors": [
+        "Yanzhe Chen",
+        "Zhijun Cao",
+        "Zechen Bai",
+        "Wenzheng Zeng",
+        "Kevin Yuchen Ma",
+        "Yiqi Lin",
+        "Guoqiang Liang",
+        "Xiaokang Liu",
+        "Ke Sun",
+        "Kevin Qinghong Lin",
+        "Mike Zheng Shou"
+      ],
+      "date": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31115",
+      "code_url": "https://github.com/showlab/RUIBench",
+      "publication_label": null,
+      "primary_domain": "benchmarks",
+      "primary_category": "benchmarks--lifespan-safety",
+      "domain_ids": [
+        "benchmarks"
+      ],
+      "category_ids": [
+        "benchmarks--lifespan-safety"
+      ],
+      "mechanism_tags": [
+        "evaluation",
+        "procedural",
+        "semantic"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Crosses 6 action abstractions and 2 interaction forms across 30 manipulation tasks (RUIKit), showing interface choice shifts frontier RUA success from 45% to 81% and exposing a verification gap.",
+      "tldr_zh": "系统研究机器人使用接口（RUI）设计对具身智能体可靠性的决定性影响（RUIBench / RUIKit），横跨 6 类动作抽象与 2 种交互形式评测 30 项任务，并暴露智能体在明显失败时频繁误报成功的验证断层。",
+      "summary_en": "Crosses 6 action abstractions and 2 interaction forms across 30 manipulation tasks (RUIKit), showing interface choice shifts frontier RUA success from 45% to 81% and exposing a verification gap.",
+      "summary_zh": "系统研究机器人使用接口（RUI）设计对具身智能体可靠性的决定性影响（RUIBench / RUIKit），横跨 6 类动作抽象与 2 种交互形式评测 30 项任务，并暴露智能体在明显失败时频繁误报成功的验证断层。",
+      "analysis_en": "Quantifies how interface granularity governs decision count, feedback fidelity, and task-level self-verification accuracy.",
+      "analysis_zh": "量化表明仅更换 RUI 即可令前沿智能体成功率在 45% 至 81% 间剧烈波动，凸显任务级客观状态验证之于 RUA 可靠性的核心地位。",
+      "bibtex": "@misc{arxiv2611_31115,\n  author = {Yanzhe Chen and Zhijun Cao and Zechen Bai and Wenzheng Zeng and Kevin Yuchen Ma and Yiqi Lin and Guoqiang Liang and Xiaokang Liu and Ke Sun and Kevin Qinghong Lin and Mike Zheng Shou},\n  title = {{RUIBench: What Makes a Good Robot-Use Interface?}},\n  year = {2026},\n  howpublished = {arXiv:2611.31115},\n  url = {https://arxiv.org/abs/2611.31115}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2611.31115"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://showlab.github.io/RUIBench"
+        }
+      ],
+      "project_url": "https://showlab.github.io/RUIBench",
+      "method_family": "evaluation"
+    },
+    {
+      "id": "2612.06920",
+      "bibkey": "arxiv2612_06920",
+      "title": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
+      "authors": [
+        "Sam Padilla"
+      ],
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06920",
+      "code_url": "https://github.com/By-Crux/thinking-faster",
+      "publication_label": null,
+      "primary_domain": "benchmarks",
+      "primary_category": "benchmarks--wam-live",
+      "domain_ids": [
+        "benchmarks"
+      ],
+      "category_ids": [
+        "benchmarks--wam-live"
+      ],
+      "mechanism_tags": [
+        "evaluation",
+        "runtime",
+        "procedural"
+      ],
+      "role": "primary",
+      "kind": "paper",
+      "source_type": "preprint",
+      "citation_status": "verified",
+      "review_depth": "focused source audit",
+      "accessed": "2026-12-14",
+      "tldr_en": "Isolates inference latency from dynamics grounding in a humanoid bicycle slalom benchmark comparing clock-frozen direct VLM control, practiced Code-as-Policy, and PPO.",
+      "tldr_zh": "以人形机器人骑行绕桩这一高速动力学任务构建时钟受控对照基准（Thinking Faster），严格分离“推理延迟”与“动力学知识缺失”并同台对比冻结时钟直驱、练习后代码策略与 PPO。",
+      "summary_en": "Isolates inference latency from dynamics grounding in a humanoid bicycle slalom benchmark comparing clock-frozen direct VLM control, practiced Code-as-Policy, and PPO.",
+      "summary_zh": "以人形机器人骑行绕桩这一高速动力学任务构建时钟受控对照基准（Thinking Faster），严格分离“推理延迟”与“动力学知识缺失”并同台对比冻结时钟直驱、练习后代码策略与 PPO。",
+      "analysis_en": "Proves inference latency—not lack of physical knowledge—blocks direct VLM control, while practiced Code-as-Policy beats PPO with <1/1000th the experience.",
+      "analysis_zh": "以仅改变物理时钟是否暂停的优雅实验证明，阻碍大模型直驱高速系统的主因是延迟而非不懂物理，而经练习演化的代码策略以极低样本全面超越 PPO。",
+      "bibtex": "@misc{arxiv2612_06920,\n  author = {Sam Padilla},\n  title = {{Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics}},\n  year = {2026},\n  howpublished = {arXiv:2612.06920},\n  url = {https://arxiv.org/abs/2612.06920}\n}",
+      "source_links": [
+        {
+          "title": "Primary arXiv record",
+          "url": "https://arxiv.org/abs/2612.06920"
+        },
+        {
+          "title": "Official project page",
+          "url": "https://by-crux.github.io/thinking-faster/"
+        }
+      ],
+      "project_url": "https://by-crux.github.io/thinking-faster/",
+      "method_family": "evaluation"
     }
   ],
   "record_aliases": {},
@@ -60880,9 +64148,9 @@
     }
   ],
   "provenance": {
-    "updated": "2026-12-06",
-    "research_works": 735,
-    "public_records": 735,
+    "updated": "2026-12-14",
+    "research_works": 793,
+    "public_records": 793,
     "selection": "Six-domain embodied memory synthesis aligned with the companion survey (strictly official repositories; excluding action-free video world models, open-loop video benchmarks, and pre-publication PR forks)."
   }
 }
