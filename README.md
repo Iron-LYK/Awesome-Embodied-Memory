@@ -525,6 +525,7 @@ Runtime task-solving memory: virtual context paging, temporal knowledge graphs, 
 | [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442v2) | [![Paper](assets/link-paper.svg)](https://arxiv.org/abs/2304.03442v2) | arXiv<br>2023-04-07 | Stores experiences, forms reflections, and retrieves relevant records for behavioral planning. |
 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366v4) | [![Paper](assets/link-paper.svg)](https://arxiv.org/abs/2303.11366v4) | arXiv<br>2023-03-20 | Carries textual reflections derived from task feedback across attempts without updating model weights. |
 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629v3) ◇ | [![Paper](assets/link-paper.svg)](https://arxiv.org/abs/2210.03629v3) [![GitHub stars](https://img.shields.io/github/stars/ysymyth/ReAct.svg?style=social&label=Star)](https://github.com/ysymyth/ReAct) [![Web](assets/link-web.svg)](https://react-lm.github.io) | ICLR<br>2022-10-06 | Interleaves reasoning and actions so environmental feedback can revise subsequent decisions. |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
 
 <a id="vlm--harness-rsi"></a>
 
